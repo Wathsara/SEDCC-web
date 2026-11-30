@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-29T00:21:06.630Z",
+  "syncedAt": "2026-11-30T01:12:59.217Z",
   "season": "2026-27",
   "grades": [
     {
@@ -795,11 +795,11 @@
                 "name": "Casey Falcons Grade 4"
               },
               "values": [
-                4,
-                24,
-                1.903,
-                1.916,
-                4,
+                5,
+                30,
+                1.753,
+                1.856,
+                5,
                 0,
                 0,
                 0,
@@ -816,11 +816,11 @@
                 "name": "Melbourne Knights Grade 4"
               },
               "values": [
+                5,
+                24,
+                1.361,
+                0.976,
                 4,
-                18,
-                1.393,
-                0.984,
-                3,
                 1,
                 0,
                 0,
@@ -837,12 +837,12 @@
                 "name": "Melbourne Titans - 4"
               },
               "values": [
-                4,
+                5,
                 18,
-                0.997,
-                -0.457,
+                0.886,
+                -0.884,
                 3,
-                1,
+                2,
                 0,
                 0,
                 0,
@@ -854,37 +854,16 @@
             },
             {
               "team": {
-                "id": "3cd5aa0c-c20b-4452-b2e6-798c5cfebb48",
-                "name": "Melbourne Crickeroos Grade 4"
+                "id": "64a6043e-8aaf-408c-8e98-ed00bc6a1965",
+                "name": "South Eastern Dreamers Grade 4"
               },
               "values": [
-                4,
+                5,
                 12,
-                1.341,
-                0.774,
+                1.298,
+                0.537,
                 2,
-                1,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0
-              ],
-              "conferenceId": null
-            },
-            {
-              "team": {
-                "id": "8c254f3a-8b87-4ad0-aa74-6bad093c935a",
-                "name": "Hartley CC - 4"
-              },
-              "values": [
-                4,
-                12,
-                0.553,
-                -2.133,
-                2,
-                2,
+                3,
                 0,
                 0,
                 0,
@@ -900,11 +879,11 @@
                 "name": "Ocean XI - Grade 4"
               },
               "values": [
-                4,
-                6,
-                1.159,
-                1.187,
-                1,
+                5,
+                12,
+                1.264,
+                1.47,
+                2,
                 2,
                 0,
                 0,
@@ -917,15 +896,36 @@
             },
             {
               "team": {
-                "id": "64a6043e-8aaf-408c-8e98-ed00bc6a1965",
-                "name": "South Eastern Dreamers Grade 4"
+                "id": "3cd5aa0c-c20b-4452-b2e6-798c5cfebb48",
+                "name": "Melbourne Crickeroos Grade 4"
               },
               "values": [
-                4,
-                6,
-                1.113,
-                -0.012,
+                5,
+                12,
+                1.201,
+                0.398,
+                2,
+                2,
+                0,
+                0,
+                0,
+                0,
                 1,
+                0
+              ],
+              "conferenceId": null
+            },
+            {
+              "team": {
+                "id": "8c254f3a-8b87-4ad0-aa74-6bad093c935a",
+                "name": "Hartley CC - 4"
+              },
+              "values": [
+                5,
+                12,
+                0.531,
+                -2.196,
+                2,
                 3,
                 0,
                 0,
@@ -942,12 +942,12 @@
                 "name": "Eastern Rebels  Senior Men 4"
               },
               "values": [
-                4,
+                5,
                 0,
-                0.428,
-                -2.692,
+                0.489,
+                -2.409,
                 0,
-                4,
+                5,
                 0,
                 0,
                 0,

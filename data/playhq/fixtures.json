@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-29T00:21:06.630Z",
+  "syncedAt": "2026-11-30T01:12:59.217Z",
   "season": "2026-27",
   "teams": [
     {
@@ -828,7 +828,7 @@
         },
         {
           "id": "7afeda50-6d7f-4318-8a15-8f6648fe79c0",
-          "status": "UPCOMING",
+          "status": "FINAL",
           "type": null,
           "round": "Round 5",
           "roundShort": "R5",
@@ -838,13 +838,13 @@
           ],
           "isHome": false,
           "opponent": "Hartley CC - 4",
-          "outcome": null,
+          "outcome": "WON",
           "venue": "Charles Green Recreation Reserve",
           "ground": "Charles Green Reserve",
           "suburb": "ENDEAVOUR HILLS",
           "mapQuery": "Charles%20Green%20Recreation%20Reserve%2C%20ENDEAVOUR%20HILLS%2C%20VIC",
-          "ourScore": null,
-          "theirScore": null
+          "ourScore": "8/218 (40 ov)",
+          "theirScore": "114 (29.1 ov)"
         },
         {
           "id": "2c5429df-6469-48d3-8905-161722637bb3",

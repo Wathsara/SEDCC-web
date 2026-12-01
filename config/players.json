@@ -168,7 +168,8 @@
         "S. Galagedara"
       ],
       "teams": [
-        "loc-2"
+        "loc-2",
+        "grade-4"
       ],
       "role": null,
       "battingStyle": null,
@@ -245,7 +246,8 @@
         "H. Munasinghe"
       ],
       "teams": [
-        "loc-2"
+        "loc-2",
+        "grade-4"
       ],
       "role": null,
       "battingStyle": null,
@@ -798,9 +800,7 @@
         "K. Fernando",
         "Kavindu Fernando"
       ],
-      "teams": [
-        "grade-4"
-      ],
+      "teams": [],
       "role": null,
       "battingStyle": null,
       "bowlingStyle": null,

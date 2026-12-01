@@ -42,6 +42,43 @@ const QUALITY = 82;
 const force = process.argv.includes('--force');
 
 const roster = JSON.parse(await readFile(resolve(ROOT, 'config/players.json'), 'utf8')).players;
+const season = JSON.parse(await readFile(resolve(ROOT, 'config/season-2026-27.json'), 'utf8'));
+
+/*
+  Sides that wear their own kit keep their own folder of portraits, because
+  src/lib/portraits.ts will not fall back to the club photo for them — a
+  player who turns out for both LOC 2 and Grade 4 would otherwise appear on
+  the Sunday squad page in the Saturday kit.
+
+  The source folder is matched to the side by name, so dropping a photo in
+  src/assets/players/Grade4/ is all it takes: "Grade4" and "grade-4" normalise
+  to the same thing. LOC1 and LOC2 normalise onto their slugs too, but neither
+  is marked ownKit, so neither gets a folder — they share the club photo, which
+  is the arrangement they already had.
+*/
+const ownKit = new Map(
+  (season.teams ?? [])
+    .filter((t) => t.ownKit)
+    .map((t) => [String(t.slug).replace(/[^a-z0-9]/gi, '').toLowerCase(), t.slug]),
+);
+
+const ownKitSlugs = new Set(ownKit.values());
+
+/**
+ * Whether a kit photo of this player may also serve as their club photo.
+ *
+ * Only when the own-kit side is the only side they turn out for. Aruna Perera
+ * plays LOC 2 as well as Grade 4, so his Sunday photo standing in as the club
+ * photo would put him in the blue kit on the LOC 2 squad page — the very thing
+ * the own-kit rule exists to prevent, arriving by the back door. He keeps the
+ * silhouette off the Sunday page until the club photographs him in whites.
+ *
+ * Someone who only plays Grade 4 has no such conflict: the kit photo is the
+ * only photo of them there will ever be, and a silhouette on /stats/ and the
+ * all-time table when a real photograph exists helps nobody.
+ */
+const kitPhotoCanStandIn = (player) =>
+  (player.teams ?? []).every((t) => ownKitSlugs.has(t));
 
 /**
  * Everything a photo for this player might plausibly be called.
@@ -194,19 +231,30 @@ async function toPortrait(src) {
   return framed.webp({ quality: QUALITY, alphaQuality: 90 }).toBuffer();
 }
 
+/*
+  Kit folders go last. A kit photo stands in as the club photo only when no
+  other one exists, so the sides that supply the club photo have to be read
+  first — otherwise Grade4, which sorts before LOC2, claims Harith Perera's
+  club photo for the Sunday kit and LOC2's Saturday one is then skipped as
+  "already up to date".
+*/
+const isKit = (name) => ownKit.has(name.replace(/[^a-z0-9]/gi, '').toLowerCase());
 const teams = (await readdir(SOURCE, { withFileTypes: true }))
   .filter((d) => d.isDirectory() && d.name !== 'portraits')
-  .map((d) => d.name);
+  .map((d) => d.name)
+  .sort((a, b) => Number(isKit(a)) - Number(isKit(b)) || a.localeCompare(b));
 
 await mkdir(OUT, { recursive: true });
 
 const done = [];
 const skipped = [];
 const unmatched = [];
+const alsoDefault = [];
 let savedBytes = 0;
 
 for (const team of teams) {
   const dir = resolve(SOURCE, team);
+  const kit = ownKit.get(team.replace(/[^a-z0-9]/gi, '').toLowerCase());
   for (const file of (await readdir(dir)).sort()) {
     if (!/\.(png|jpe?g|webp|avif|tiff?)$/i.test(file)) continue;
 
@@ -222,7 +270,7 @@ for (const team of teams) {
     }
 
     const src = resolve(dir, file);
-    const dest = resolve(OUT, `${player.id}.webp`);
+    const dest = kit ? resolve(OUT, kit, `${player.id}.webp`) : resolve(OUT, `${player.id}.webp`);
 
     if (!force && existsSync(dest) && (await stat(dest)).mtimeMs >= (await stat(src)).mtimeMs) {
       skipped.push(player.name);
@@ -231,12 +279,28 @@ for (const team of teams) {
 
     const before = (await stat(src)).size;
     const buf = await toPortrait(src);
+    await mkdir(dirname(dest), { recursive: true });
     await writeFile(dest, buf);
+
+    /*
+      A kit photo stands in as the club photo only for a player who turns out
+      for no other side — see kitPhotoCanStandIn. A club photo that already
+      exists is left alone either way: it is the Saturday kit, and this is not
+      it.
+    */
+    if (kit && kitPhotoCanStandIn(player)) {
+      const fallback = resolve(OUT, `${player.id}.webp`);
+      if (!existsSync(fallback)) {
+        await writeFile(fallback, buf);
+        alsoDefault.push(player.name);
+      }
+    }
 
     savedBytes += before - buf.length;
     done.push({
       name: player.name,
       id: player.id,
+      kit,
       from: `${team}/${file}`,
       before,
       after: buf.length,
@@ -251,10 +315,13 @@ if (done.length) {
   for (const d of done) {
     console.log(
       `    ${d.name.padEnd(24)} ${mb(d.before).padStart(8)} -> ${mb(d.after).padStart(8)}` +
-        `   ${d.id}.webp`,
+        `   ${d.kit ? `${d.kit}/` : ''}${d.id}.webp`,
     );
   }
   console.log(`\n  saved ${mb(savedBytes)}`);
+}
+if (alsoDefault.length) {
+  console.log(`\n  also used as the club photo (no other one exists): ${alsoDefault.join(', ')}`);
 }
 if (skipped.length) console.log(`\n  unchanged: ${skipped.join(', ')}`);
 if (unmatched.length) {

@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-18T01:33:57.298Z",
+  "syncedAt": "2026-11-30T01:12:59.217Z",
   "season": "2026-27",
   "grades": [
     {
@@ -133,20 +133,20 @@
                 "name": "South Eastern Dreamers 1st XI"
               },
               "values": [
-                5,
-                30,
-                1.79,
-                2.135,
-                5,
+                7,
+                39,
+                1.736,
+                1.891,
+                6,
                 0,
                 0,
                 0,
                 0,
                 0,
-                1091,
-                26,
-                844,
-                36
+                1250,
+                31,
+                999,
+                43
               ],
               "conferenceId": null
             },
@@ -156,43 +156,20 @@
                 "name": "AYC Harlequins 1st XI"
               },
               "values": [
+                7,
+                33,
+                2.064,
+                1.738,
                 5,
-                24,
-                2.065,
-                1.268,
-                4,
                 1,
                 0,
                 0,
                 0,
                 0,
-                1048,
-                23,
-                971,
-                44
-              ],
-              "conferenceId": null
-            },
-            {
-              "team": {
-                "id": "4bba393f-8aac-4a9b-806c-006c114a7e5a",
-                "name": "Knox Churches 1st XI"
-              },
-              "values": [
-                5,
-                24,
-                1.264,
-                0.58,
-                4,
-                1,
-                0,
-                0,
-                0,
-                0,
-                895,
-                34,
-                875,
-                42
+                1304,
+                32,
+                1066,
+                54
               ],
               "conferenceId": null
             },
@@ -202,66 +179,43 @@
                 "name": "Alphington United 1st XI"
               },
               "values": [
-                5,
-                18,
-                1.108,
-                0.306,
-                2,
-                1,
-                1,
-                0,
-                0,
-                0,
-                825,
-                28,
-                824,
-                31
-              ],
-              "conferenceId": null
-            },
-            {
-              "team": {
-                "id": "75957c0f-53b6-4d34-b1c8-6af85d700d98",
-                "name": "Monash University 1st XI"
-              },
-              "values": [
-                5,
-                9,
-                0.968,
-                -0.055,
-                1,
+                7,
+                27,
+                1.248,
+                0.728,
                 3,
+                1,
+                1,
                 0,
                 0,
                 0,
-                0,
-                691,
-                34,
-                651,
-                31
+                1056,
+                36,
+                964,
+                41
               ],
               "conferenceId": null
             },
             {
               "team": {
-                "id": "17606286-9310-4be3-815c-49500d8ada4d",
-                "name": "Knox City 1st XI"
+                "id": "4bba393f-8aac-4a9b-806c-006c114a7e5a",
+                "name": "Knox Churches 1st XI"
               },
               "values": [
-                5,
-                6,
-                0.709,
-                -1.175,
-                1,
+                7,
+                27,
+                1.063,
+                0.073,
                 4,
+                2,
                 0,
                 0,
                 0,
                 0,
-                616,
+                1035,
                 44,
-                711,
-                36
+                1106,
+                50
               ],
               "conferenceId": null
             },
@@ -271,20 +225,66 @@
                 "name": "Deepdene Uniting 2nd XI"
               },
               "values": [
-                5,
-                6,
-                0.598,
-                -1.867,
+                7,
+                15,
+                0.672,
+                -1.446,
+                2,
+                4,
+                0,
+                0,
+                0,
+                0,
+                1016,
+                47,
+                1223,
+                38
+              ],
+              "conferenceId": null
+            },
+            {
+              "team": {
+                "id": "75957c0f-53b6-4d34-b1c8-6af85d700d98",
+                "name": "Monash University 1st XI"
+              },
+              "values": [
+                7,
+                12,
+                0.955,
+                -0.063,
                 1,
                 4,
                 0,
                 0,
                 0,
                 0,
-                894,
-                38,
-                1102,
-                28
+                812,
+                44,
+                773,
+                40
+              ],
+              "conferenceId": null
+            },
+            {
+              "team": {
+                "id": "17606286-9310-4be3-815c-49500d8ada4d",
+                "name": "Knox City 1st XI"
+              },
+              "values": [
+                7,
+                9,
+                0.613,
+                -1.724,
+                1,
+                5,
+                0,
+                0,
+                0,
+                0,
+                711,
+                54,
+                967,
+                45
               ],
               "conferenceId": null
             },
@@ -294,20 +294,20 @@
                 "name": "Melbourne Sixers 1st XI"
               },
               "values": [
-                5,
-                3,
-                0.51,
-                -1.006,
+                7,
+                6,
+                0.533,
+                -0.958,
                 0,
-                4,
+                5,
                 1,
                 0,
                 0,
                 0,
-                961,
-                47,
-                1043,
-                26
+                1116,
+                54,
+                1202,
+                31
               ],
               "conferenceId": null
             }
@@ -468,70 +468,47 @@
           "standings": [
             {
               "team": {
-                "id": "ca12b473-b355-408d-afe4-a285d0127dd3",
-                "name": "South Eastern Dreamers 2nd XI"
+                "id": "f607744b-f920-40b2-a310-b78a2e7d4279",
+                "name": "Manningham 1st XI"
               },
               "values": [
-                5,
-                24,
-                1.511,
-                1.742,
-                3,
+                7,
+                30,
+                1.599,
+                1.313,
+                4,
+                1,
                 0,
                 0,
                 0,
                 0,
-                0,
-                480,
-                16,
-                556,
-                28
+                1120,
+                39,
+                844,
+                47
               ],
               "conferenceId": null
             },
             {
               "team": {
-                "id": "f607744b-f920-40b2-a310-b78a2e7d4279",
-                "name": "Manningham 1st XI"
+                "id": "ca12b473-b355-408d-afe4-a285d0127dd3",
+                "name": "South Eastern Dreamers 2nd XI"
               },
               "values": [
-                5,
-                21,
-                1.784,
-                1.506,
+                7,
+                27,
+                1.063,
+                0.819,
                 3,
                 1,
                 0,
                 0,
                 0,
                 0,
-                915,
-                32,
-                641,
-                40
-              ],
-              "conferenceId": null
-            },
-            {
-              "team": {
-                "id": "ed1f6eb0-5ca6-4b39-9126-10d8e3e70604",
-                "name": "Balwyn Saints 3rd XI"
-              },
-              "values": [
-                5,
-                18,
-                1.183,
-                -0.246,
-                3,
-                2,
-                0,
-                0,
-                0,
-                0,
-                712,
-                35,
-                619,
-                36
+                620,
+                25,
+                700,
+                30
               ],
               "conferenceId": null
             },
@@ -541,8 +518,8 @@
                 "name": "Salvation Army Waverley 1st XI"
               },
               "values": [
-                5,
-                15,
+                7,
+                21,
                 1.147,
                 -0.082,
                 2,
@@ -560,12 +537,35 @@
             },
             {
               "team": {
+                "id": "ed1f6eb0-5ca6-4b39-9126-10d8e3e70604",
+                "name": "Balwyn Saints 3rd XI"
+              },
+              "values": [
+                7,
+                21,
+                1.137,
+                -0.328,
+                3,
+                3,
+                0,
+                0,
+                0,
+                0,
+                915,
+                42,
+                824,
+                43
+              ],
+              "conferenceId": null
+            },
+            {
+              "team": {
                 "id": "076979e2-82b5-4c2f-be75-860e3c4dc1ab",
                 "name": "STC South Camberwell 2nd XI"
               },
               "values": [
-                5,
-                15,
+                7,
+                21,
                 0.876,
                 -0.363,
                 2,
@@ -583,12 +583,35 @@
             },
             {
               "team": {
+                "id": "01d9a0e5-d922-456b-9ab0-62f47d577d88",
+                "name": "Melbourne Sixers 2nd X1"
+              },
+              "values": [
+                7,
+                18,
+                1.026,
+                1.037,
+                2,
+                3,
+                0,
+                0,
+                0,
+                0,
+                779,
+                37,
+                821,
+                40
+              ],
+              "conferenceId": null
+            },
+            {
+              "team": {
                 "id": "8a37b904-851e-46d5-a727-12e663ecee4d",
                 "name": "Malvern Valley 1st XI"
               },
               "values": [
-                5,
-                12,
+                7,
+                18,
                 0.552,
                 -1.36,
                 1,
@@ -606,35 +629,12 @@
             },
             {
               "team": {
-                "id": "01d9a0e5-d922-456b-9ab0-62f47d577d88",
-                "name": "Melbourne Sixers 2nd X1"
-              },
-              "values": [
-                5,
-                9,
-                0.826,
-                0.591,
-                1,
-                3,
-                0,
-                0,
-                0,
-                0,
-                635,
-                35,
-                681,
-                31
-              ],
-              "conferenceId": null
-            },
-            {
-              "team": {
                 "id": "ade36bb9-6ff3-45d1-9e0c-bbf00ac579f0",
                 "name": "St. Pauls Oakleigh 3rd XI"
               },
               "values": [
-                5,
-                6,
+                7,
+                12,
                 0.547,
                 -2.072,
                 0,
@@ -795,33 +795,12 @@
                 "name": "Casey Falcons Grade 4"
               },
               "values": [
-                3,
-                18,
-                1.54,
-                1.286,
-                3,
+                5,
+                30,
+                1.753,
+                1.856,
+                5,
                 0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "conferenceId": null
-            },
-            {
-              "team": {
-                "id": "a3917ae2-b674-4929-b7e6-5f96213faa5b",
-                "name": "Melbourne Titans - 4"
-              },
-              "values": [
-                3,
-                12,
-                1.241,
-                0.119,
-                2,
-                1,
                 0,
                 0,
                 0,
@@ -837,11 +816,11 @@
                 "name": "Melbourne Knights Grade 4"
               },
               "values": [
-                3,
-                12,
-                1.201,
-                0.5,
-                2,
+                5,
+                24,
+                1.361,
+                0.976,
+                4,
                 1,
                 0,
                 0,
@@ -854,37 +833,16 @@
             },
             {
               "team": {
-                "id": "3cd5aa0c-c20b-4452-b2e6-798c5cfebb48",
-                "name": "Melbourne Crickeroos Grade 4"
+                "id": "a3917ae2-b674-4929-b7e6-5f96213faa5b",
+                "name": "Melbourne Titans - 4"
               },
               "values": [
+                5,
+                18,
+                0.886,
+                -0.884,
                 3,
-                12,
-                1.184,
-                0.281,
                 2,
-                1,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "conferenceId": null
-            },
-            {
-              "team": {
-                "id": "8c254f3a-8b87-4ad0-aa74-6bad093c935a",
-                "name": "Hartley CC - 4"
-              },
-              "values": [
-                3,
-                12,
-                0.717,
-                -1.375,
-                2,
-                1,
                 0,
                 0,
                 0,
@@ -900,12 +858,12 @@
                 "name": "South Eastern Dreamers Grade 4"
               },
               "values": [
-                3,
-                6,
-                1.393,
-                0.591,
-                1,
+                5,
+                12,
+                1.298,
+                0.537,
                 2,
+                3,
                 0,
                 0,
                 0,
@@ -921,11 +879,11 @@
                 "name": "Ocean XI - Grade 4"
               },
               "values": [
-                3,
-                0,
-                0.792,
-                -0.01,
-                0,
+                5,
+                12,
+                1.264,
+                1.47,
+                2,
                 2,
                 0,
                 0,
@@ -938,16 +896,58 @@
             },
             {
               "team": {
+                "id": "3cd5aa0c-c20b-4452-b2e6-798c5cfebb48",
+                "name": "Melbourne Crickeroos Grade 4"
+              },
+              "values": [
+                5,
+                12,
+                1.201,
+                0.398,
+                2,
+                2,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              "conferenceId": null
+            },
+            {
+              "team": {
+                "id": "8c254f3a-8b87-4ad0-aa74-6bad093c935a",
+                "name": "Hartley CC - 4"
+              },
+              "values": [
+                5,
+                12,
+                0.531,
+                -2.196,
+                2,
+                3,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "conferenceId": null
+            },
+            {
+              "team": {
                 "id": "2015fe91-210f-4070-924d-9eb3569f0a24",
                 "name": "Eastern Rebels  Senior Men 4"
               },
               "values": [
-                3,
+                5,
                 0,
-                0.453,
-                -1.803,
+                0.489,
+                -2.409,
                 0,
-                3,
+                5,
                 0,
                 0,
                 0,

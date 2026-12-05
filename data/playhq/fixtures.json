@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-03T20:07:20.993Z",
+  "syncedAt": "2026-12-05T01:39:27.061Z",
   "season": "2026-27",
   "teams": [
     {
@@ -159,7 +159,7 @@
         },
         {
           "id": "ce9c2e86-dcd7-4aad-bae3-be1d434b436a",
-          "status": "UPCOMING",
+          "status": null,
           "type": null,
           "round": "Round 8",
           "roundShort": "R8",
@@ -527,7 +527,7 @@
         },
         {
           "id": "4fc9410c-cd57-4d3f-8fb0-7077965dd402",
-          "status": "UPCOMING",
+          "status": null,
           "type": null,
           "round": "Round 8",
           "roundShort": "R8",

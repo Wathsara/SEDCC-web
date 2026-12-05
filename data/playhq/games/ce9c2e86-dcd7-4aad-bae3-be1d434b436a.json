@@ -1,0 +1,368 @@
+{
+  "id": "ce9c2e86-dcd7-4aad-bae3-be1d434b436a",
+  "gradeId": "c6d23fbe-698c-4244-88c0-107c8be49b79",
+  "grade": {
+    "id": "c6d23fbe-698c-4244-88c0-107c8be49b79",
+    "name": "13. LOC 1 McCarthy Shield"
+  },
+  "organisation": {
+    "id": "05ee99c2-3e3e-481f-aee1-dcbdaaf6bc87",
+    "name": "Eastern Cricket Association"
+  },
+  "round": {
+    "id": "b6364311-74f2-47a6-a749-b54ef76d8c88",
+    "name": "Round 8",
+    "abbreviatedName": "R8",
+    "isFinalRound": false
+  },
+  "status": "PENDING",
+  "type": "oneDay",
+  "schedule": [
+    {
+      "day": null,
+      "dateTime": "2026-12-05T01:30:00.000Z",
+      "playingSurfaceId": "e85950f2-30e4-452a-b117-4ec02396d794"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "0fe0e2c6-e135-4706-8c61-3563075a5a93",
+      "firstName": "Kushan",
+      "lastName": "Perera",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": true,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "c09e11a3-9f57-4596-9d2a-4a2ce3e1a422",
+      "firstName": null,
+      "lastName": null,
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": true,
+      "isRegisteredPlayer": false,
+      "visible": false,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "495fed86-c675-46ad-a76d-52d943b765bd",
+      "firstName": "Will",
+      "lastName": "Seeley",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "9b5c4f26-ae57-44bc-9ce7-caa7e2f9ed0a",
+      "playerPosition": null
+    },
+    {
+      "id": "3f1f61d3-f619-49e8-bd74-4f966b69b429",
+      "firstName": "Christopher",
+      "lastName": "Menz",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "9b5c4f26-ae57-44bc-9ce7-caa7e2f9ed0a",
+      "playerPosition": null
+    },
+    {
+      "id": "fc060eb0-cb0b-4d14-a1af-cadc7032b930",
+      "firstName": "Rhys",
+      "lastName": "Ellis",
+      "captainRole": "CAPTAIN",
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "9b5c4f26-ae57-44bc-9ce7-caa7e2f9ed0a",
+      "playerPosition": null
+    },
+    {
+      "id": "6f2334a8-82ea-411b-aa62-569a722d9195",
+      "firstName": "Archie",
+      "lastName": "Egan",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "9b5c4f26-ae57-44bc-9ce7-caa7e2f9ed0a",
+      "playerPosition": null
+    },
+    {
+      "id": "f8671898-fd29-4ca3-89eb-56ba210d84c4",
+      "firstName": "Harry",
+      "lastName": "Mazzarolo",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "9b5c4f26-ae57-44bc-9ce7-caa7e2f9ed0a",
+      "playerPosition": null
+    },
+    {
+      "id": "4ab6aaa9-2cae-46e7-bb6e-e0793b754bfc",
+      "firstName": "Amiel",
+      "lastName": "Raniga",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "9b5c4f26-ae57-44bc-9ce7-caa7e2f9ed0a",
+      "playerPosition": null
+    },
+    {
+      "id": "915fc58d-3816-4e74-a2ff-b8bd5ccc983e",
+      "firstName": "Anil",
+      "lastName": "Bala",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "9b5c4f26-ae57-44bc-9ce7-caa7e2f9ed0a",
+      "playerPosition": null
+    },
+    {
+      "id": "845d2ebf-67b4-44d4-a37c-a414e963d3d6",
+      "firstName": "Rory",
+      "lastName": "Smeaton",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "9b5c4f26-ae57-44bc-9ce7-caa7e2f9ed0a",
+      "playerPosition": null
+    },
+    {
+      "id": "1100b7c8-4631-4a5b-a32f-05b2752c159a",
+      "firstName": "Ryan",
+      "lastName": "Siddiqui",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "9b5c4f26-ae57-44bc-9ce7-caa7e2f9ed0a",
+      "playerPosition": null
+    },
+    {
+      "id": "10687489-5c40-4fb8-b5d2-600daa10900e",
+      "firstName": "Asher",
+      "lastName": "Siddiqui",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "9b5c4f26-ae57-44bc-9ce7-caa7e2f9ed0a",
+      "playerPosition": null
+    },
+    {
+      "id": "379c5785-f6ab-4868-9b2b-e8645ca9f30f",
+      "firstName": "Sunith",
+      "lastName": "Yakkali",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "9b5c4f26-ae57-44bc-9ce7-caa7e2f9ed0a",
+      "playerPosition": null
+    },
+    {
+      "id": "81ce6ea6-3f03-45d6-a7a3-ea238f4e5037",
+      "firstName": "Janaka",
+      "lastName": "Muthukumarana",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "5739ec5e-8f9d-4acd-8c7a-739abde34889",
+      "firstName": "Pasindu",
+      "lastName": "Sunilchandra",
+      "captainRole": "VICE_CAPTAIN",
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "185ab853-8710-40e0-b24d-163a67346598",
+      "firstName": "Yasindu",
+      "lastName": "Hendavitharana",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "f4ca4615-7bde-416d-ad81-c5bc99c4f270",
+      "firstName": "Santhuka",
+      "lastName": "De Silva",
+      "captainRole": "CAPTAIN",
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "af3e6313-29ba-40fa-a46d-1d0292374fad",
+      "firstName": "Dinuth",
+      "lastName": "Deerasooriya",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "7ca443a5-bec6-49e2-93be-643d4e08488a",
+      "firstName": "Thisura",
+      "lastName": "Waduge",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "c163f1f2-725d-449e-9557-182cf732e7e3",
+      "firstName": "Yadeesha",
+      "lastName": "Deerasooriya",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "b515c831-bee5-44d3-9f4b-89ee2a65c795",
+      "firstName": "Naveen",
+      "lastName": "Fernando",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "a8d78ced-0c98-4219-b041-29c509540286",
+      "firstName": "Ivan",
+      "lastName": "Udakara",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "8c459011-44c9-429e-b8de-47b52cebdf24",
+      "firstName": "Janaka",
+      "lastName": "Lokubalasuriyage Don",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    }
+  ],
+  "teams": [
+    {
+      "id": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "name": "South Eastern Dreamers 1st XI",
+      "isHomeTeam": true,
+      "outcome": null,
+      "organisation": {
+        "id": "3e34387e-2fd6-48b6-8318-9659939e2c29",
+        "name": "South Eastern Dreamers Cricket Club"
+      }
+    },
+    {
+      "id": "9b5c4f26-ae57-44bc-9ce7-caa7e2f9ed0a",
+      "name": "Deepdene Uniting 2nd XI",
+      "isHomeTeam": false,
+      "outcome": null,
+      "organisation": {
+        "id": "bfb58518-4a41-4c99-9ce5-6c8a7687a24f",
+        "name": "Deepdene Uniting Cricket Club"
+      }
+    }
+  ],
+  "coinToss": null,
+  "periods": [],
+  "playingSurfaces": [
+    {
+      "id": "e85950f2-30e4-452a-b117-4ec02396d794",
+      "name": "Oval 1",
+      "abbreviatedName": "OvAC2",
+      "longitude": "145.277645587921",
+      "latitude": "-38.0892593791554",
+      "venue": {
+        "id": "0695a5b3-e750-48e2-a4fd-8657161c8282",
+        "name": "Donnelly Recreation Reserve",
+        "timezone": "Australia/Melbourne"
+      }
+    }
+  ],
+  "_syncedAt": "2026-12-05T01:39:16.762Z",
+  "_updatedAt": "2026-09-25T02:57:12.000Z"
+}

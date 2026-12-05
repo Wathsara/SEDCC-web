@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-05T01:39:27.416Z",
+  "generatedAt": "2026-12-05T20:40:58.214Z",
   "note": "Names in PlayHQ scorecards with no match in config/players.json. Add each as a new player or as an alias of an existing one.",
   "names": [
     {
       "name": "Janaka Muthukumarana",
-      "appearances": 4
+      "appearances": 5
     },
     {
       "name": "Kushan Perera",
-      "appearances": 2
+      "appearances": 3
     },
     {
       "name": "Anushka Withanage",

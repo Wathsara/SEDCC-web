@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-05T01:39:27.061Z",
+  "syncedAt": "2026-12-05T20:40:57.951Z",
   "season": "2026-27",
   "teams": [
     {
@@ -159,7 +159,7 @@
         },
         {
           "id": "ce9c2e86-dcd7-4aad-bae3-be1d434b436a",
-          "status": null,
+          "status": "FINAL",
           "type": null,
           "round": "Round 8",
           "roundShort": "R8",
@@ -169,13 +169,13 @@
           ],
           "isHome": true,
           "opponent": "Deepdene Uniting 2nd XI",
-          "outcome": null,
+          "outcome": "WON",
           "venue": "Donnelly Recreation Reserve",
           "ground": "Oval 1",
           "suburb": "CRANBOURNE",
           "mapQuery": "Donnelly%20Recreation%20Reserve%2C%20CRANBOURNE%2C%20VIC",
-          "ourScore": null,
-          "theirScore": null,
+          "ourScore": "0/128 (28.1 ov)",
+          "theirScore": "127 (38.2 ov)",
           "matchCentreUrl": "https://play.cricket.com.au/match/9e0ee0df-7ff7-4ce4-9e7f-384b68f8ec6b?tab=summary"
         },
         {
@@ -527,7 +527,7 @@
         },
         {
           "id": "4fc9410c-cd57-4d3f-8fb0-7077965dd402",
-          "status": null,
+          "status": "FINAL",
           "type": null,
           "round": "Round 8",
           "roundShort": "R8",
@@ -537,13 +537,13 @@
           ],
           "isHome": false,
           "opponent": "Salvation Army Waverley 1st XI",
-          "outcome": null,
+          "outcome": "WON",
           "venue": "Scoresby Secondary College",
           "ground": "Scoresby Secondary College",
           "suburb": "SCORESBY",
           "mapQuery": "Scoresby%20Secondary%20College%2C%20SCORESBY%2C%20VIC",
-          "ourScore": null,
-          "theirScore": null,
+          "ourScore": "7/135 (37 ov)",
+          "theirScore": "6/134 (40 ov)",
           "matchCentreUrl": "https://play.cricket.com.au/match/0be5e977-25f4-4d5d-a940-e0f9a0af4e01?tab=summary"
         },
         {

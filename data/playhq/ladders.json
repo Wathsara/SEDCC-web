@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-05T20:40:57.951Z",
+  "syncedAt": "2026-12-06T00:51:01.640Z",
   "season": "2026-27",
   "grades": [
     {
@@ -495,20 +495,20 @@
                 "name": "Manningham 1st XI"
               },
               "values": [
-                7,
+                8,
                 30,
-                1.599,
-                1.313,
+                1.478,
+                1.304,
                 4,
-                1,
+                2,
                 0,
                 0,
                 0,
                 0,
-                1120,
-                39,
-                844,
-                47
+                1243,
+                49,
+                978,
+                57
               ],
               "conferenceId": null
             },
@@ -560,6 +560,29 @@
             },
             {
               "team": {
+                "id": "8a37b904-851e-46d5-a727-12e663ecee4d",
+                "name": "Malvern Valley 1st XI"
+              },
+              "values": [
+                8,
+                24,
+                0.671,
+                -1.255,
+                2,
+                2,
+                0,
+                0,
+                0,
+                0,
+                534,
+                36,
+                597,
+                27
+              ],
+              "conferenceId": null
+            },
+            {
+              "team": {
                 "id": "9c5a84fe-aa1c-4615-9634-b6a8cf9b84f9",
                 "name": "Salvation Army Waverley 1st XI"
               },
@@ -601,29 +624,6 @@
                 47,
                 960,
                 49
-              ],
-              "conferenceId": null
-            },
-            {
-              "team": {
-                "id": "8a37b904-851e-46d5-a727-12e663ecee4d",
-                "name": "Malvern Valley 1st XI"
-              },
-              "values": [
-                7,
-                18,
-                0.552,
-                -1.36,
-                1,
-                2,
-                0,
-                0,
-                0,
-                0,
-                400,
-                26,
-                474,
-                17
               ],
               "conferenceId": null
             },

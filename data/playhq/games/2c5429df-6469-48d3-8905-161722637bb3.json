@@ -1,0 +1,212 @@
+{
+  "id": "2c5429df-6469-48d3-8905-161722637bb3",
+  "gradeId": "acaf4ecb-04d6-43ed-966c-dfb94205fa00",
+  "grade": {
+    "id": "acaf4ecb-04d6-43ed-966c-dfb94205fa00",
+    "name": "Grade 4"
+  },
+  "organisation": {
+    "id": "d2ad3868-6a1c-47c2-8f4e-0ddb37d40960",
+    "name": "Victorian Sunday Cricket Association"
+  },
+  "round": {
+    "id": "31945e6c-19d0-4aee-a883-c42ac1c7764d",
+    "name": "Round 6",
+    "abbreviatedName": "R6",
+    "isFinalRound": false
+  },
+  "status": "PENDING",
+  "type": "oneDay",
+  "schedule": [
+    {
+      "day": null,
+      "dateTime": "2026-12-06T02:00:00.000Z",
+      "playingSurfaceId": "eb9afd5b-7eae-411d-b49f-db46dc7a5dea"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "d80879e3-092c-443d-afcf-9ae241638e70",
+      "firstName": "Sanjeewa",
+      "lastName": "Jayawardane",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "64a6043e-8aaf-408c-8e98-ed00bc6a1965",
+      "playerPosition": null
+    },
+    {
+      "id": "4561a5b8-671e-4d7c-a659-851b00c9b3ec",
+      "firstName": "Wathsara",
+      "lastName": "Daluwatta",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "64a6043e-8aaf-408c-8e98-ed00bc6a1965",
+      "playerPosition": null
+    },
+    {
+      "id": "020455f8-ff60-4b4b-a5d6-4279516e9fee",
+      "firstName": "Amila",
+      "lastName": "Jayanuwan",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "64a6043e-8aaf-408c-8e98-ed00bc6a1965",
+      "playerPosition": null
+    },
+    {
+      "id": "424fa86e-3a4e-41a2-9943-be54aeb2ca67",
+      "firstName": "Pavan",
+      "lastName": "Ariyadasa",
+      "captainRole": "CAPTAIN",
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "64a6043e-8aaf-408c-8e98-ed00bc6a1965",
+      "playerPosition": null
+    },
+    {
+      "id": "937bca8c-8c3e-468a-9907-d85a063772aa",
+      "firstName": "Dilan",
+      "lastName": "samarakoon",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "64a6043e-8aaf-408c-8e98-ed00bc6a1965",
+      "playerPosition": null
+    },
+    {
+      "id": "07ca8aa0-444c-4669-b537-3d8300e0995d",
+      "firstName": "Thisara Nilupul",
+      "lastName": "Lankathilake",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "64a6043e-8aaf-408c-8e98-ed00bc6a1965",
+      "playerPosition": null
+    },
+    {
+      "id": "54a9a03c-20a9-4fbe-87cf-b96d9819f607",
+      "firstName": "Harith",
+      "lastName": "Perera",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "64a6043e-8aaf-408c-8e98-ed00bc6a1965",
+      "playerPosition": null
+    },
+    {
+      "id": "a3674e95-aa49-4681-86f6-5c2588480e8c",
+      "firstName": "Kalindu",
+      "lastName": "Kumarasinghe",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "64a6043e-8aaf-408c-8e98-ed00bc6a1965",
+      "playerPosition": null
+    },
+    {
+      "id": "ce592cc1-4325-461b-9dba-adc9f6d7872f",
+      "firstName": "INDIKA",
+      "lastName": "KARUNATHILAKA",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "64a6043e-8aaf-408c-8e98-ed00bc6a1965",
+      "playerPosition": null
+    },
+    {
+      "id": "73f4e856-eb8f-4129-8609-5589c40ec220",
+      "firstName": "Aruna",
+      "lastName": "Perera",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "64a6043e-8aaf-408c-8e98-ed00bc6a1965",
+      "playerPosition": null
+    },
+    {
+      "id": "a04f517c-f517-4000-acba-944114f3ecc0",
+      "firstName": "Mahesh",
+      "lastName": "Fernando",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "64a6043e-8aaf-408c-8e98-ed00bc6a1965",
+      "playerPosition": null
+    }
+  ],
+  "teams": [
+    {
+      "id": "64a6043e-8aaf-408c-8e98-ed00bc6a1965",
+      "name": "South Eastern Dreamers Grade 4",
+      "isHomeTeam": false,
+      "outcome": null,
+      "organisation": {
+        "id": "3e34387e-2fd6-48b6-8318-9659939e2c29",
+        "name": "South Eastern Dreamers Cricket Club"
+      }
+    },
+    {
+      "id": "7785949d-00d6-4f68-a2fa-a31e353ce859",
+      "name": "Ocean XI - Grade 4",
+      "isHomeTeam": true,
+      "outcome": null,
+      "organisation": {
+        "id": "a73ef912-a8f8-42c6-a4cd-7a6bfc8b1c02",
+        "name": "Ocean 11 Cricket Club"
+      }
+    }
+  ],
+  "coinToss": null,
+  "periods": [],
+  "playingSurfaces": [
+    {
+      "id": "eb9afd5b-7eae-411d-b49f-db46dc7a5dea",
+      "name": "Ramlegh Reserve Field 1 (East)",
+      "abbreviatedName": "RRCS1",
+      "longitude": "145.34206607360522",
+      "latitude": "-38.113328456155",
+      "venue": {
+        "id": "2fde39f9-0835-4cf2-9b9d-41f8584d2b43",
+        "name": "Ramlegh Reserve",
+        "timezone": "Australia/Melbourne"
+      }
+    }
+  ],
+  "_syncedAt": "2026-12-07T01:04:46.897Z",
+  "_updatedAt": "2026-11-25T10:52:49.000Z"
+}

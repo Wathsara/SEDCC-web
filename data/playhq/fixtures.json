@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-06T00:51:01.640Z",
+  "syncedAt": "2026-12-07T01:04:52.524Z",
   "season": "2026-27",
   "teams": [
     {
@@ -848,7 +848,7 @@
         },
         {
           "id": "2c5429df-6469-48d3-8905-161722637bb3",
-          "status": "UPCOMING",
+          "status": null,
           "type": null,
           "round": "Round 6",
           "roundShort": "R6",

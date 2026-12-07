@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-06T00:51:01.640Z",
+  "syncedAt": "2026-12-07T01:04:52.524Z",
   "season": "2026-27",
   "grades": [
     {
@@ -795,12 +795,12 @@
                 "name": "Casey Falcons Grade 4"
               },
               "values": [
-                5,
+                6,
                 30,
-                1.753,
-                1.856,
+                1.372,
+                1.327,
                 5,
-                0,
+                1,
                 0,
                 0,
                 0,
@@ -816,12 +816,12 @@
                 "name": "Melbourne Knights Grade 4"
               },
               "values": [
-                5,
+                6,
                 24,
-                1.361,
-                0.976,
+                1.271,
+                0.664,
                 4,
-                1,
+                2,
                 0,
                 0,
                 0,
@@ -833,16 +833,58 @@
             },
             {
               "team": {
+                "id": "3cd5aa0c-c20b-4452-b2e6-798c5cfebb48",
+                "name": "Melbourne Crickeroos Grade 4"
+              },
+              "values": [
+                6,
+                18,
+                1.365,
+                0.551,
+                3,
+                2,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              "conferenceId": null
+            },
+            {
+              "team": {
                 "id": "a3917ae2-b674-4929-b7e6-5f96213faa5b",
                 "name": "Melbourne Titans - 4"
               },
               "values": [
-                5,
+                6,
                 18,
-                0.886,
-                -0.884,
+                0.86,
+                -0.826,
                 3,
-                2,
+                3,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "conferenceId": null
+            },
+            {
+              "team": {
+                "id": "8c254f3a-8b87-4ad0-aa74-6bad093c935a",
+                "name": "Hartley CC - 4"
+              },
+              "values": [
+                6,
+                18,
+                0.601,
+                -1.605,
+                3,
+                3,
                 0,
                 0,
                 0,
@@ -896,57 +938,15 @@
             },
             {
               "team": {
-                "id": "3cd5aa0c-c20b-4452-b2e6-798c5cfebb48",
-                "name": "Melbourne Crickeroos Grade 4"
-              },
-              "values": [
-                5,
-                12,
-                1.201,
-                0.398,
-                2,
-                2,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0
-              ],
-              "conferenceId": null
-            },
-            {
-              "team": {
-                "id": "8c254f3a-8b87-4ad0-aa74-6bad093c935a",
-                "name": "Hartley CC - 4"
-              },
-              "values": [
-                5,
-                12,
-                0.531,
-                -2.196,
-                2,
-                3,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "conferenceId": null
-            },
-            {
-              "team": {
                 "id": "2015fe91-210f-4070-924d-9eb3569f0a24",
                 "name": "Eastern Rebels  Senior Men 4"
               },
               "values": [
-                5,
-                0,
-                0.489,
-                -2.409,
-                0,
+                6,
+                6,
+                0.584,
+                -1.902,
+                1,
                 5,
                 0,
                 0,

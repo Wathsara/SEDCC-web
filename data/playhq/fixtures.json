@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-07T01:04:52.524Z",
+  "syncedAt": "2026-12-08T01:01:58.223Z",
   "season": "2026-27",
   "teams": [
     {
@@ -848,7 +848,7 @@
         },
         {
           "id": "2c5429df-6469-48d3-8905-161722637bb3",
-          "status": null,
+          "status": "FINAL",
           "type": null,
           "round": "Round 6",
           "roundShort": "R6",
@@ -858,13 +858,13 @@
           ],
           "isHome": false,
           "opponent": "Ocean XI - Grade 4",
-          "outcome": null,
+          "outcome": "WON",
           "venue": "Ramlegh Reserve",
           "ground": "Ramlegh Reserve Field 1 (East)",
           "suburb": "CLYDE NORTH",
           "mapQuery": "Ramlegh%20Reserve%2C%20CLYDE%20NORTH%2C%20VIC",
-          "ourScore": null,
-          "theirScore": null
+          "ourScore": "3/184 (25.3 ov)",
+          "theirScore": "9/182 (40 ov)"
         },
         {
           "id": "b6027aa5-7789-4cd3-b7bb-69bcff57db7a",

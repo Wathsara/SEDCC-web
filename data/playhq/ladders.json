@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-07T01:04:52.524Z",
+  "syncedAt": "2026-12-08T01:01:58.223Z",
   "season": "2026-27",
   "grades": [
     {
@@ -833,6 +833,27 @@
             },
             {
               "team": {
+                "id": "64a6043e-8aaf-408c-8e98-ed00bc6a1965",
+                "name": "South Eastern Dreamers Grade 4"
+              },
+              "values": [
+                6,
+                18,
+                1.409,
+                0.741,
+                3,
+                3,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "conferenceId": null
+            },
+            {
+              "team": {
                 "id": "3cd5aa0c-c20b-4452-b2e6-798c5cfebb48",
                 "name": "Melbourne Crickeroos Grade 4"
               },
@@ -896,37 +917,16 @@
             },
             {
               "team": {
-                "id": "64a6043e-8aaf-408c-8e98-ed00bc6a1965",
-                "name": "South Eastern Dreamers Grade 4"
-              },
-              "values": [
-                5,
-                12,
-                1.298,
-                0.537,
-                2,
-                3,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0
-              ],
-              "conferenceId": null
-            },
-            {
-              "team": {
                 "id": "7785949d-00d6-4f68-a2fa-a31e353ce859",
                 "name": "Ocean XI - Grade 4"
               },
               "values": [
-                5,
+                6,
                 12,
-                1.264,
-                1.47,
+                1.057,
+                0.897,
                 2,
-                2,
+                3,
                 0,
                 0,
                 0,

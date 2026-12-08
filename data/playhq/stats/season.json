@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:04:52.761Z",
+  "generatedAt": "2026-12-08T01:01:58.473Z",
   "season": "2026-27",
   "players": [
     {
@@ -66,6 +66,156 @@
             "average": 34.33,
             "economy": 4.12,
             "best": "1/14",
+            "fourWicketHauls": 0,
+            "fiveWicketHauls": 0
+          },
+          "fielding": {
+            "catches": 1,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "playerId": "amila-jayanuwan",
+      "displayName": "Amila Jayanuwan",
+      "teams": [
+        "grade-4"
+      ],
+      "matches": 6,
+      "batting": {
+        "innings": 6,
+        "notOuts": 0,
+        "runs": 199,
+        "balls": 176,
+        "highScore": "96",
+        "average": 33.17,
+        "strikeRate": 113.07,
+        "fifties": 1,
+        "hundreds": 0,
+        "fours": 28,
+        "sixes": 3
+      },
+      "bowling": {
+        "innings": 0,
+        "balls": 0,
+        "overs": "0.0",
+        "maidens": 0,
+        "runs": 0,
+        "wickets": 0,
+        "average": null,
+        "economy": null,
+        "best": "—",
+        "fourWicketHauls": 0,
+        "fiveWicketHauls": 0
+      },
+      "fielding": {
+        "catches": 1,
+        "stumpings": 0,
+        "runOuts": 0
+      },
+      "byTeam": {
+        "grade-4": {
+          "matches": 6,
+          "batting": {
+            "innings": 6,
+            "notOuts": 0,
+            "runs": 199,
+            "balls": 176,
+            "highScore": "96",
+            "average": 33.17,
+            "strikeRate": 113.07,
+            "fifties": 1,
+            "hundreds": 0,
+            "fours": 28,
+            "sixes": 3
+          },
+          "bowling": {
+            "innings": 0,
+            "balls": 0,
+            "overs": "0.0",
+            "maidens": 0,
+            "runs": 0,
+            "wickets": 0,
+            "average": null,
+            "economy": null,
+            "best": "—",
+            "fourWicketHauls": 0,
+            "fiveWicketHauls": 0
+          },
+          "fielding": {
+            "catches": 1,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "playerId": "mahesh-fernando",
+      "displayName": "Mahesh Fernando",
+      "teams": [
+        "grade-4"
+      ],
+      "matches": 6,
+      "batting": {
+        "innings": 6,
+        "notOuts": 2,
+        "runs": 179,
+        "balls": 185,
+        "highScore": "102*",
+        "average": 44.75,
+        "strikeRate": 96.76,
+        "fifties": 0,
+        "hundreds": 1,
+        "fours": 23,
+        "sixes": 1
+      },
+      "bowling": {
+        "innings": 6,
+        "balls": 270,
+        "overs": "45.0",
+        "maidens": 2,
+        "runs": 175,
+        "wickets": 13,
+        "average": 13.46,
+        "economy": 3.89,
+        "best": "3/22",
+        "fourWicketHauls": 0,
+        "fiveWicketHauls": 0
+      },
+      "fielding": {
+        "catches": 1,
+        "stumpings": 0,
+        "runOuts": 0
+      },
+      "byTeam": {
+        "grade-4": {
+          "matches": 6,
+          "batting": {
+            "innings": 6,
+            "notOuts": 2,
+            "runs": 179,
+            "balls": 185,
+            "highScore": "102*",
+            "average": 44.75,
+            "strikeRate": 96.76,
+            "fifties": 0,
+            "hundreds": 1,
+            "fours": 23,
+            "sixes": 1
+          },
+          "bowling": {
+            "innings": 6,
+            "balls": 270,
+            "overs": "45.0",
+            "maidens": 2,
+            "runs": 175,
+            "wickets": 13,
+            "average": 13.46,
+            "economy": 3.89,
+            "best": "3/22",
             "fourWicketHauls": 0,
             "fiveWicketHauls": 0
           },
@@ -222,81 +372,6 @@
           "fielding": {
             "catches": 0,
             "stumpings": 2,
-            "runOuts": 0
-          }
-        }
-      }
-    },
-    {
-      "playerId": "mahesh-fernando",
-      "displayName": "Mahesh Fernando",
-      "teams": [
-        "grade-4"
-      ],
-      "matches": 5,
-      "batting": {
-        "innings": 5,
-        "notOuts": 1,
-        "runs": 139,
-        "balls": 139,
-        "highScore": "102*",
-        "average": 34.75,
-        "strikeRate": 100,
-        "fifties": 0,
-        "hundreds": 1,
-        "fours": 18,
-        "sixes": 0
-      },
-      "bowling": {
-        "innings": 5,
-        "balls": 228,
-        "overs": "38.0",
-        "maidens": 2,
-        "runs": 152,
-        "wickets": 11,
-        "average": 13.82,
-        "economy": 4,
-        "best": "3/22",
-        "fourWicketHauls": 0,
-        "fiveWicketHauls": 0
-      },
-      "fielding": {
-        "catches": 1,
-        "stumpings": 0,
-        "runOuts": 0
-      },
-      "byTeam": {
-        "grade-4": {
-          "matches": 5,
-          "batting": {
-            "innings": 5,
-            "notOuts": 1,
-            "runs": 139,
-            "balls": 139,
-            "highScore": "102*",
-            "average": 34.75,
-            "strikeRate": 100,
-            "fifties": 0,
-            "hundreds": 1,
-            "fours": 18,
-            "sixes": 0
-          },
-          "bowling": {
-            "innings": 5,
-            "balls": 228,
-            "overs": "38.0",
-            "maidens": 2,
-            "runs": 152,
-            "wickets": 11,
-            "average": 13.82,
-            "economy": 4,
-            "best": "3/22",
-            "fourWicketHauls": 0,
-            "fiveWicketHauls": 0
-          },
-          "fielding": {
-            "catches": 1,
-            "stumpings": 0,
             "runOuts": 0
           }
         }
@@ -788,69 +863,70 @@
       }
     },
     {
-      "playerId": "amila-jayanuwan",
-      "displayName": "Amila Jayanuwan",
+      "playerId": "harith-perera",
+      "displayName": "Harith Perera",
       "teams": [
-        "grade-4"
+        "grade-4",
+        "loc-2"
       ],
-      "matches": 5,
+      "matches": 9,
       "batting": {
-        "innings": 5,
+        "innings": 7,
         "notOuts": 0,
-        "runs": 103,
-        "balls": 108,
-        "highScore": "39",
-        "average": 20.6,
-        "strikeRate": 95.37,
+        "runs": 102,
+        "balls": 165,
+        "highScore": "45",
+        "average": 14.57,
+        "strikeRate": 61.82,
         "fifties": 0,
         "hundreds": 0,
-        "fours": 12,
-        "sixes": 1
+        "fours": 6,
+        "sixes": 0
       },
       "bowling": {
-        "innings": 0,
-        "balls": 0,
-        "overs": "0.0",
-        "maidens": 0,
-        "runs": 0,
-        "wickets": 0,
-        "average": null,
-        "economy": null,
-        "best": "—",
+        "innings": 9,
+        "balls": 252,
+        "overs": "42.0",
+        "maidens": 5,
+        "runs": 184,
+        "wickets": 8,
+        "average": 23,
+        "economy": 4.38,
+        "best": "2/22",
         "fourWicketHauls": 0,
         "fiveWicketHauls": 0
       },
       "fielding": {
         "catches": 0,
         "stumpings": 0,
-        "runOuts": 0
+        "runOuts": 1
       },
       "byTeam": {
         "grade-4": {
-          "matches": 5,
+          "matches": 6,
           "batting": {
-            "innings": 5,
+            "innings": 6,
             "notOuts": 0,
-            "runs": 103,
-            "balls": 108,
-            "highScore": "39",
-            "average": 20.6,
-            "strikeRate": 95.37,
+            "runs": 102,
+            "balls": 165,
+            "highScore": "45",
+            "average": 17,
+            "strikeRate": 61.82,
             "fifties": 0,
             "hundreds": 0,
-            "fours": 12,
-            "sixes": 1
+            "fours": 6,
+            "sixes": 0
           },
           "bowling": {
-            "innings": 0,
-            "balls": 0,
-            "overs": "0.0",
-            "maidens": 0,
-            "runs": 0,
-            "wickets": 0,
-            "average": null,
-            "economy": null,
-            "best": "—",
+            "innings": 6,
+            "balls": 138,
+            "overs": "23.0",
+            "maidens": 2,
+            "runs": 128,
+            "wickets": 6,
+            "average": 21.33,
+            "economy": 5.57,
+            "best": "2/22",
             "fourWicketHauls": 0,
             "fiveWicketHauls": 0
           },
@@ -858,6 +934,40 @@
             "catches": 0,
             "stumpings": 0,
             "runOuts": 0
+          }
+        },
+        "loc-2": {
+          "matches": 3,
+          "batting": {
+            "innings": 1,
+            "notOuts": 0,
+            "runs": 0,
+            "balls": 0,
+            "highScore": "0",
+            "average": 0,
+            "strikeRate": null,
+            "fifties": 0,
+            "hundreds": 0,
+            "fours": 0,
+            "sixes": 0
+          },
+          "bowling": {
+            "innings": 3,
+            "balls": 114,
+            "overs": "19.0",
+            "maidens": 3,
+            "runs": 56,
+            "wickets": 2,
+            "average": 28,
+            "economy": 2.95,
+            "best": "2/23",
+            "fourWicketHauls": 0,
+            "fiveWicketHauls": 0
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 1
           }
         }
       }
@@ -869,14 +979,14 @@
         "loc-2",
         "grade-4"
       ],
-      "matches": 11,
+      "matches": 12,
       "batting": {
-        "innings": 8,
+        "innings": 9,
         "notOuts": 1,
         "runs": 99,
         "balls": 130,
         "highScore": "26",
-        "average": 14.14,
+        "average": 12.38,
         "strikeRate": 76.15,
         "fifties": 0,
         "hundreds": 0,
@@ -884,14 +994,14 @@
         "sixes": 2
       },
       "bowling": {
-        "innings": 10,
-        "balls": 288,
-        "overs": "48.0",
+        "innings": 11,
+        "balls": 312,
+        "overs": "52.0",
         "maidens": 5,
-        "runs": 217,
-        "wickets": 10,
-        "average": 21.7,
-        "economy": 4.52,
+        "runs": 242,
+        "wickets": 11,
+        "average": 22,
+        "economy": 4.65,
         "best": "4/40",
         "fourWicketHauls": 1,
         "fiveWicketHauls": 0
@@ -937,14 +1047,14 @@
           }
         },
         "grade-4": {
-          "matches": 5,
+          "matches": 6,
           "batting": {
-            "innings": 4,
+            "innings": 5,
             "notOuts": 0,
             "runs": 77,
             "balls": 104,
             "highScore": "26",
-            "average": 19.25,
+            "average": 15.4,
             "strikeRate": 74.04,
             "fifties": 0,
             "hundreds": 0,
@@ -952,14 +1062,14 @@
             "sixes": 2
           },
           "bowling": {
-            "innings": 4,
-            "balls": 102,
-            "overs": "17.0",
+            "innings": 5,
+            "balls": 126,
+            "overs": "21.0",
             "maidens": 1,
-            "runs": 95,
-            "wickets": 3,
-            "average": 31.67,
-            "economy": 5.59,
+            "runs": 120,
+            "wickets": 4,
+            "average": 30,
+            "economy": 5.71,
             "best": "2/14",
             "fourWicketHauls": 0,
             "fiveWicketHauls": 0
@@ -968,116 +1078,6 @@
             "catches": 3,
             "stumpings": 1,
             "runOuts": 0
-          }
-        }
-      }
-    },
-    {
-      "playerId": "harith-perera",
-      "displayName": "Harith Perera",
-      "teams": [
-        "grade-4",
-        "loc-2"
-      ],
-      "matches": 8,
-      "batting": {
-        "innings": 6,
-        "notOuts": 0,
-        "runs": 97,
-        "balls": 151,
-        "highScore": "45",
-        "average": 16.17,
-        "strikeRate": 64.24,
-        "fifties": 0,
-        "hundreds": 0,
-        "fours": 5,
-        "sixes": 0
-      },
-      "bowling": {
-        "innings": 8,
-        "balls": 228,
-        "overs": "38.0",
-        "maidens": 4,
-        "runs": 170,
-        "wickets": 7,
-        "average": 24.29,
-        "economy": 4.47,
-        "best": "2/22",
-        "fourWicketHauls": 0,
-        "fiveWicketHauls": 0
-      },
-      "fielding": {
-        "catches": 0,
-        "stumpings": 0,
-        "runOuts": 1
-      },
-      "byTeam": {
-        "grade-4": {
-          "matches": 5,
-          "batting": {
-            "innings": 5,
-            "notOuts": 0,
-            "runs": 97,
-            "balls": 151,
-            "highScore": "45",
-            "average": 19.4,
-            "strikeRate": 64.24,
-            "fifties": 0,
-            "hundreds": 0,
-            "fours": 5,
-            "sixes": 0
-          },
-          "bowling": {
-            "innings": 5,
-            "balls": 114,
-            "overs": "19.0",
-            "maidens": 1,
-            "runs": 114,
-            "wickets": 5,
-            "average": 22.8,
-            "economy": 6,
-            "best": "2/22",
-            "fourWicketHauls": 0,
-            "fiveWicketHauls": 0
-          },
-          "fielding": {
-            "catches": 0,
-            "stumpings": 0,
-            "runOuts": 0
-          }
-        },
-        "loc-2": {
-          "matches": 3,
-          "batting": {
-            "innings": 1,
-            "notOuts": 0,
-            "runs": 0,
-            "balls": 0,
-            "highScore": "0",
-            "average": 0,
-            "strikeRate": null,
-            "fifties": 0,
-            "hundreds": 0,
-            "fours": 0,
-            "sixes": 0
-          },
-          "bowling": {
-            "innings": 3,
-            "balls": 114,
-            "overs": "19.0",
-            "maidens": 3,
-            "runs": 56,
-            "wickets": 2,
-            "average": 28,
-            "economy": 2.95,
-            "best": "2/23",
-            "fourWicketHauls": 0,
-            "fiveWicketHauls": 0
-          },
-          "fielding": {
-            "catches": 0,
-            "stumpings": 0,
-            "runOuts": 1
           }
         }
       }
@@ -1233,6 +1233,116 @@
       }
     },
     {
+      "playerId": "aruna-perera",
+      "displayName": "Aruna Perera",
+      "teams": [
+        "loc-2",
+        "grade-4"
+      ],
+      "matches": 7,
+      "batting": {
+        "innings": 7,
+        "notOuts": 1,
+        "runs": 84,
+        "balls": 107,
+        "highScore": "20",
+        "average": 14,
+        "strikeRate": 78.5,
+        "fifties": 0,
+        "hundreds": 0,
+        "fours": 14,
+        "sixes": 0
+      },
+      "bowling": {
+        "innings": 0,
+        "balls": 0,
+        "overs": "0.0",
+        "maidens": 0,
+        "runs": 0,
+        "wickets": 0,
+        "average": null,
+        "economy": null,
+        "best": "—",
+        "fourWicketHauls": 0,
+        "fiveWicketHauls": 0
+      },
+      "fielding": {
+        "catches": 5,
+        "stumpings": 2,
+        "runOuts": 1
+      },
+      "byTeam": {
+        "loc-2": {
+          "matches": 3,
+          "batting": {
+            "innings": 3,
+            "notOuts": 1,
+            "runs": 36,
+            "balls": 46,
+            "highScore": "19",
+            "average": 18,
+            "strikeRate": 78.26,
+            "fifties": 0,
+            "hundreds": 0,
+            "fours": 5,
+            "sixes": 0
+          },
+          "bowling": {
+            "innings": 0,
+            "balls": 0,
+            "overs": "0.0",
+            "maidens": 0,
+            "runs": 0,
+            "wickets": 0,
+            "average": null,
+            "economy": null,
+            "best": "—",
+            "fourWicketHauls": 0,
+            "fiveWicketHauls": 0
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "grade-4": {
+          "matches": 4,
+          "batting": {
+            "innings": 4,
+            "notOuts": 0,
+            "runs": 48,
+            "balls": 61,
+            "highScore": "20",
+            "average": 12,
+            "strikeRate": 78.69,
+            "fifties": 0,
+            "hundreds": 0,
+            "fours": 9,
+            "sixes": 0
+          },
+          "bowling": {
+            "innings": 0,
+            "balls": 0,
+            "overs": "0.0",
+            "maidens": 0,
+            "runs": 0,
+            "wickets": 0,
+            "average": null,
+            "economy": null,
+            "best": "—",
+            "fourWicketHauls": 0,
+            "fiveWicketHauls": 0
+          },
+          "fielding": {
+            "catches": 5,
+            "stumpings": 2,
+            "runOuts": 1
+          }
+        }
+      }
+    },
+    {
       "playerId": "nisitha-ginigalgodage",
       "displayName": "Nisitha Ginigalgodage",
       "teams": [
@@ -1383,129 +1493,19 @@
       }
     },
     {
-      "playerId": "aruna-perera",
-      "displayName": "Aruna Perera",
-      "teams": [
-        "loc-2",
-        "grade-4"
-      ],
-      "matches": 6,
-      "batting": {
-        "innings": 6,
-        "notOuts": 1,
-        "runs": 66,
-        "balls": 90,
-        "highScore": "20",
-        "average": 13.2,
-        "strikeRate": 73.33,
-        "fifties": 0,
-        "hundreds": 0,
-        "fours": 11,
-        "sixes": 0
-      },
-      "bowling": {
-        "innings": 0,
-        "balls": 0,
-        "overs": "0.0",
-        "maidens": 0,
-        "runs": 0,
-        "wickets": 0,
-        "average": null,
-        "economy": null,
-        "best": "—",
-        "fourWicketHauls": 0,
-        "fiveWicketHauls": 0
-      },
-      "fielding": {
-        "catches": 3,
-        "stumpings": 1,
-        "runOuts": 1
-      },
-      "byTeam": {
-        "loc-2": {
-          "matches": 3,
-          "batting": {
-            "innings": 3,
-            "notOuts": 1,
-            "runs": 36,
-            "balls": 46,
-            "highScore": "19",
-            "average": 18,
-            "strikeRate": 78.26,
-            "fifties": 0,
-            "hundreds": 0,
-            "fours": 5,
-            "sixes": 0
-          },
-          "bowling": {
-            "innings": 0,
-            "balls": 0,
-            "overs": "0.0",
-            "maidens": 0,
-            "runs": 0,
-            "wickets": 0,
-            "average": null,
-            "economy": null,
-            "best": "—",
-            "fourWicketHauls": 0,
-            "fiveWicketHauls": 0
-          },
-          "fielding": {
-            "catches": 0,
-            "stumpings": 0,
-            "runOuts": 0
-          }
-        },
-        "grade-4": {
-          "matches": 3,
-          "batting": {
-            "innings": 3,
-            "notOuts": 0,
-            "runs": 30,
-            "balls": 44,
-            "highScore": "20",
-            "average": 10,
-            "strikeRate": 68.18,
-            "fifties": 0,
-            "hundreds": 0,
-            "fours": 6,
-            "sixes": 0
-          },
-          "bowling": {
-            "innings": 0,
-            "balls": 0,
-            "overs": "0.0",
-            "maidens": 0,
-            "runs": 0,
-            "wickets": 0,
-            "average": null,
-            "economy": null,
-            "best": "—",
-            "fourWicketHauls": 0,
-            "fiveWicketHauls": 0
-          },
-          "fielding": {
-            "catches": 3,
-            "stumpings": 1,
-            "runOuts": 1
-          }
-        }
-      }
-    },
-    {
       "playerId": "thisara-nilupul-lankathilake",
       "displayName": "Thisara Nilupul Lankathilake",
       "teams": [
         "grade-4"
       ],
-      "matches": 4,
+      "matches": 5,
       "batting": {
-        "innings": 3,
+        "innings": 4,
         "notOuts": 0,
         "runs": 61,
         "balls": 86,
         "highScore": "32",
-        "average": 20.33,
+        "average": 15.25,
         "strikeRate": 70.93,
         "fifties": 0,
         "hundreds": 0,
@@ -1513,14 +1513,14 @@
         "sixes": 1
       },
       "bowling": {
-        "innings": 4,
-        "balls": 86,
-        "overs": "14.2",
+        "innings": 5,
+        "balls": 122,
+        "overs": "20.2",
         "maidens": 0,
-        "runs": 111,
-        "wickets": 2,
-        "average": 55.5,
-        "economy": 7.74,
+        "runs": 144,
+        "wickets": 3,
+        "average": 48,
+        "economy": 7.08,
         "best": "2/32",
         "fourWicketHauls": 0,
         "fiveWicketHauls": 0
@@ -1532,14 +1532,14 @@
       },
       "byTeam": {
         "grade-4": {
-          "matches": 4,
+          "matches": 5,
           "batting": {
-            "innings": 3,
+            "innings": 4,
             "notOuts": 0,
             "runs": 61,
             "balls": 86,
             "highScore": "32",
-            "average": 20.33,
+            "average": 15.25,
             "strikeRate": 70.93,
             "fifties": 0,
             "hundreds": 0,
@@ -1547,14 +1547,14 @@
             "sixes": 1
           },
           "bowling": {
-            "innings": 4,
-            "balls": 86,
-            "overs": "14.2",
+            "innings": 5,
+            "balls": 122,
+            "overs": "20.2",
             "maidens": 0,
-            "runs": 111,
-            "wickets": 2,
-            "average": 55.5,
-            "economy": 7.74,
+            "runs": 144,
+            "wickets": 3,
+            "average": 48,
+            "economy": 7.08,
             "best": "2/32",
             "fourWicketHauls": 0,
             "fiveWicketHauls": 0
@@ -1648,14 +1648,14 @@
       "teams": [
         "grade-4"
       ],
-      "matches": 5,
+      "matches": 6,
       "batting": {
-        "innings": 4,
+        "innings": 5,
         "notOuts": 1,
         "runs": 53,
         "balls": 102,
         "highScore": "27",
-        "average": 17.67,
+        "average": 13.25,
         "strikeRate": 51.96,
         "fifties": 0,
         "hundreds": 0,
@@ -1663,14 +1663,14 @@
         "sixes": 0
       },
       "bowling": {
-        "innings": 5,
-        "balls": 93,
-        "overs": "15.3",
+        "innings": 6,
+        "balls": 111,
+        "overs": "18.3",
         "maidens": 0,
-        "runs": 54,
-        "wickets": 2,
-        "average": 27,
-        "economy": 3.48,
+        "runs": 70,
+        "wickets": 3,
+        "average": 23.33,
+        "economy": 3.78,
         "best": "1/15",
         "fourWicketHauls": 0,
         "fiveWicketHauls": 0
@@ -1682,14 +1682,14 @@
       },
       "byTeam": {
         "grade-4": {
-          "matches": 5,
+          "matches": 6,
           "batting": {
-            "innings": 4,
+            "innings": 5,
             "notOuts": 1,
             "runs": 53,
             "balls": 102,
             "highScore": "27",
-            "average": 17.67,
+            "average": 13.25,
             "strikeRate": 51.96,
             "fifties": 0,
             "hundreds": 0,
@@ -1697,14 +1697,14 @@
             "sixes": 0
           },
           "bowling": {
-            "innings": 5,
-            "balls": 93,
-            "overs": "15.3",
+            "innings": 6,
+            "balls": 111,
+            "overs": "18.3",
             "maidens": 0,
-            "runs": 54,
-            "wickets": 2,
-            "average": 27,
-            "economy": 3.48,
+            "runs": 70,
+            "wickets": 3,
+            "average": 23.33,
+            "economy": 3.78,
             "best": "1/15",
             "fourWicketHauls": 0,
             "fiveWicketHauls": 0
@@ -1863,6 +1863,81 @@
             "catches": 2,
             "stumpings": 0,
             "runOuts": 0
+          }
+        }
+      }
+    },
+    {
+      "playerId": "dilan-samarakoon",
+      "displayName": "Dilan Samarakoon",
+      "teams": [
+        "grade-4"
+      ],
+      "matches": 4,
+      "batting": {
+        "innings": 4,
+        "notOuts": 1,
+        "runs": 32,
+        "balls": 67,
+        "highScore": "11*",
+        "average": 10.67,
+        "strikeRate": 47.76,
+        "fifties": 0,
+        "hundreds": 0,
+        "fours": 1,
+        "sixes": 1
+      },
+      "bowling": {
+        "innings": 1,
+        "balls": 42,
+        "overs": "7.0",
+        "maidens": 0,
+        "runs": 31,
+        "wickets": 2,
+        "average": 15.5,
+        "economy": 4.43,
+        "best": "2/31",
+        "fourWicketHauls": 0,
+        "fiveWicketHauls": 0
+      },
+      "fielding": {
+        "catches": 0,
+        "stumpings": 0,
+        "runOuts": 2
+      },
+      "byTeam": {
+        "grade-4": {
+          "matches": 4,
+          "batting": {
+            "innings": 4,
+            "notOuts": 1,
+            "runs": 32,
+            "balls": 67,
+            "highScore": "11*",
+            "average": 10.67,
+            "strikeRate": 47.76,
+            "fifties": 0,
+            "hundreds": 0,
+            "fours": 1,
+            "sixes": 1
+          },
+          "bowling": {
+            "innings": 1,
+            "balls": 42,
+            "overs": "7.0",
+            "maidens": 0,
+            "runs": 31,
+            "wickets": 2,
+            "average": 15.5,
+            "economy": 4.43,
+            "best": "2/31",
+            "fourWicketHauls": 0,
+            "fiveWicketHauls": 0
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 2
           }
         }
       }
@@ -2088,81 +2163,6 @@
             "catches": 0,
             "stumpings": 0,
             "runOuts": 0
-          }
-        }
-      }
-    },
-    {
-      "playerId": "dilan-samarakoon",
-      "displayName": "Dilan Samarakoon",
-      "teams": [
-        "grade-4"
-      ],
-      "matches": 3,
-      "batting": {
-        "innings": 3,
-        "notOuts": 0,
-        "runs": 21,
-        "balls": 59,
-        "highScore": "8",
-        "average": 7,
-        "strikeRate": 35.59,
-        "fifties": 0,
-        "hundreds": 0,
-        "fours": 1,
-        "sixes": 0
-      },
-      "bowling": {
-        "innings": 1,
-        "balls": 42,
-        "overs": "7.0",
-        "maidens": 0,
-        "runs": 31,
-        "wickets": 2,
-        "average": 15.5,
-        "economy": 4.43,
-        "best": "2/31",
-        "fourWicketHauls": 0,
-        "fiveWicketHauls": 0
-      },
-      "fielding": {
-        "catches": 0,
-        "stumpings": 0,
-        "runOuts": 2
-      },
-      "byTeam": {
-        "grade-4": {
-          "matches": 3,
-          "batting": {
-            "innings": 3,
-            "notOuts": 0,
-            "runs": 21,
-            "balls": 59,
-            "highScore": "8",
-            "average": 7,
-            "strikeRate": 35.59,
-            "fifties": 0,
-            "hundreds": 0,
-            "fours": 1,
-            "sixes": 0
-          },
-          "bowling": {
-            "innings": 1,
-            "balls": 42,
-            "overs": "7.0",
-            "maidens": 0,
-            "runs": 31,
-            "wickets": 2,
-            "average": 15.5,
-            "economy": 4.43,
-            "best": "2/31",
-            "fourWicketHauls": 0,
-            "fiveWicketHauls": 0
-          },
-          "fielding": {
-            "catches": 0,
-            "stumpings": 0,
-            "runOuts": 2
           }
         }
       }
@@ -2619,14 +2619,14 @@
         "grade-4",
         "loc-2"
       ],
-      "matches": 6,
+      "matches": 7,
       "batting": {
-        "innings": 3,
+        "innings": 4,
         "notOuts": 3,
         "runs": 4,
         "balls": 13,
         "highScore": "4*",
-        "average": null,
+        "average": 4,
         "strikeRate": 30.77,
         "fifties": 0,
         "hundreds": 0,
@@ -2634,33 +2634,33 @@
         "sixes": 0
       },
       "bowling": {
-        "innings": 6,
-        "balls": 263,
-        "overs": "43.5",
-        "maidens": 4,
-        "runs": 152,
-        "wickets": 12,
-        "average": 12.67,
-        "economy": 3.47,
+        "innings": 7,
+        "balls": 311,
+        "overs": "51.5",
+        "maidens": 5,
+        "runs": 183,
+        "wickets": 14,
+        "average": 13.07,
+        "economy": 3.53,
         "best": "5/32",
         "fourWicketHauls": 1,
         "fiveWicketHauls": 1
       },
       "fielding": {
-        "catches": 0,
+        "catches": 1,
         "stumpings": 0,
         "runOuts": 0
       },
       "byTeam": {
         "grade-4": {
-          "matches": 5,
+          "matches": 6,
           "batting": {
-            "innings": 3,
+            "innings": 4,
             "notOuts": 3,
             "runs": 4,
             "balls": 13,
             "highScore": "4*",
-            "average": null,
+            "average": 4,
             "strikeRate": 30.77,
             "fifties": 0,
             "hundreds": 0,
@@ -2668,20 +2668,20 @@
             "sixes": 0
           },
           "bowling": {
-            "innings": 5,
-            "balls": 233,
-            "overs": "38.5",
-            "maidens": 4,
-            "runs": 125,
-            "wickets": 12,
-            "average": 10.42,
-            "economy": 3.22,
+            "innings": 6,
+            "balls": 281,
+            "overs": "46.5",
+            "maidens": 5,
+            "runs": 156,
+            "wickets": 14,
+            "average": 11.14,
+            "economy": 3.33,
             "best": "5/32",
             "fourWicketHauls": 1,
             "fiveWicketHauls": 1
           },
           "fielding": {
-            "catches": 0,
+            "catches": 1,
             "stumpings": 0,
             "runOuts": 0
           }
@@ -3063,14 +3063,14 @@
       "teams": [
         "grade-4"
       ],
-      "matches": 2,
+      "matches": 3,
       "batting": {
-        "innings": 2,
+        "innings": 3,
         "notOuts": 0,
         "runs": 1,
         "balls": 14,
         "highScore": "1",
-        "average": 0.5,
+        "average": 0.33,
         "strikeRate": 7.14,
         "fifties": 0,
         "hundreds": 0,
@@ -3097,14 +3097,14 @@
       },
       "byTeam": {
         "grade-4": {
-          "matches": 2,
+          "matches": 3,
           "batting": {
-            "innings": 2,
+            "innings": 3,
             "notOuts": 0,
             "runs": 1,
             "balls": 14,
             "highScore": "1",
-            "average": 0.5,
+            "average": 0.33,
             "strikeRate": 7.14,
             "fifties": 0,
             "hundreds": 0,
@@ -3136,16 +3136,17 @@
       "playerId": "kalindu-kumarasinghe",
       "displayName": "Kalindu Kumarasinghe",
       "teams": [
-        "loc-2"
+        "loc-2",
+        "grade-4"
       ],
-      "matches": 3,
+      "matches": 4,
       "batting": {
-        "innings": 1,
+        "innings": 2,
         "notOuts": 1,
         "runs": 0,
         "balls": 1,
         "highScore": "0*",
-        "average": null,
+        "average": 0,
         "strikeRate": 0,
         "fifties": 0,
         "hundreds": 0,
@@ -3153,14 +3154,14 @@
         "sixes": 0
       },
       "bowling": {
-        "innings": 3,
-        "balls": 60,
-        "overs": "10.0",
-        "maidens": 1,
-        "runs": 47,
-        "wickets": 3,
-        "average": 15.67,
-        "economy": 4.7,
+        "innings": 4,
+        "balls": 108,
+        "overs": "18.0",
+        "maidens": 2,
+        "runs": 85,
+        "wickets": 4,
+        "average": 21.25,
+        "economy": 4.72,
         "best": "3/7",
         "fourWicketHauls": 0,
         "fiveWicketHauls": 0
@@ -3196,6 +3197,40 @@
             "average": 15.67,
             "economy": 4.7,
             "best": "3/7",
+            "fourWicketHauls": 0,
+            "fiveWicketHauls": 0
+          },
+          "fielding": {
+            "catches": 0,
+            "stumpings": 0,
+            "runOuts": 0
+          }
+        },
+        "grade-4": {
+          "matches": 1,
+          "batting": {
+            "innings": 1,
+            "notOuts": 0,
+            "runs": 0,
+            "balls": 0,
+            "highScore": "0",
+            "average": 0,
+            "strikeRate": null,
+            "fifties": 0,
+            "hundreds": 0,
+            "fours": 0,
+            "sixes": 0
+          },
+          "bowling": {
+            "innings": 1,
+            "balls": 48,
+            "overs": "8.0",
+            "maidens": 1,
+            "runs": 38,
+            "wickets": 1,
+            "average": 38,
+            "economy": 4.75,
+            "best": "1/38",
             "fourWicketHauls": 0,
             "fiveWicketHauls": 0
           },

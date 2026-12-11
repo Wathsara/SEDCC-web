@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-10T08:09:19.087Z",
+  "syncedAt": "2026-12-11T09:38:15.932Z",
   "season": "2026-27",
   "grades": [
     {
@@ -833,6 +833,27 @@
             },
             {
               "team": {
+                "id": "a3917ae2-b674-4929-b7e6-5f96213faa5b",
+                "name": "Melbourne Titans - 4"
+              },
+              "values": [
+                6,
+                24,
+                0.86,
+                -0.826,
+                4,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "conferenceId": null
+            },
+            {
+              "team": {
                 "id": "64a6043e-8aaf-408c-8e98-ed00bc6a1965",
                 "name": "South Eastern Dreamers Grade 4"
               },
@@ -869,27 +890,6 @@
                 0,
                 0,
                 1,
-                0
-              ],
-              "conferenceId": null
-            },
-            {
-              "team": {
-                "id": "a3917ae2-b674-4929-b7e6-5f96213faa5b",
-                "name": "Melbourne Titans - 4"
-              },
-              "values": [
-                6,
-                18,
-                0.86,
-                -0.826,
-                3,
-                3,
-                0,
-                0,
-                0,
-                0,
-                0,
                 0
               ],
               "conferenceId": null
@@ -943,16 +943,16 @@
               },
               "values": [
                 6,
-                6,
+                0,
                 0.584,
                 -1.902,
-                1,
+                0,
                 5,
                 0,
                 0,
                 0,
                 0,
-                0,
+                1,
                 0
               ],
               "conferenceId": null

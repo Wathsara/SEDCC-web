@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-11T09:38:16.206Z",
+  "generatedAt": "2026-12-12T10:03:34.869Z",
   "note": "Names in PlayHQ scorecards with no match in config/players.json. Add each as a new player or as an alias of an existing one.",
   "names": [
     {
       "name": "Janaka Muthukumarana",
-      "appearances": 5
+      "appearances": 6
     },
     {
       "name": "Kushan Perera",
@@ -15,11 +15,19 @@
       "appearances": 2
     },
     {
+      "name": "Asher Munasinghe",
+      "appearances": 1
+    },
+    {
       "name": "Yakdehikandage Dilan Yasintha Costa",
       "appearances": 1
     },
     {
       "name": "Shenal Fernandez",
+      "appearances": 1
+    },
+    {
+      "name": "Rajitha Anuruddha Jayasekara Hewa Geeganage",
       "appearances": 1
     }
   ]

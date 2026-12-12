@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-11T09:38:15.932Z",
+  "syncedAt": "2026-12-12T10:03:34.539Z",
   "season": "2026-27",
   "teams": [
     {
@@ -180,7 +180,7 @@
         },
         {
           "id": "fd286a48-6ac0-481a-85b6-d248220ea655",
-          "status": "UPCOMING",
+          "status": "FINAL",
           "type": null,
           "round": "Round 9",
           "roundShort": "R9",
@@ -190,13 +190,13 @@
           ],
           "isHome": false,
           "opponent": "Knox City 1st XI",
-          "outcome": null,
+          "outcome": "WON",
           "venue": "Lewis Park Reserve",
           "ground": "Oval 1",
           "suburb": "WANTIRNA SOUTH",
           "mapQuery": "Lewis%20Park%20Reserve%2C%20WANTIRNA%20SOUTH%2C%20VIC",
-          "ourScore": null,
-          "theirScore": null,
+          "ourScore": "9/206 (40 ov)",
+          "theirScore": "150 (35.3 ov)",
           "matchCentreUrl": "https://play.cricket.com.au/match/59740d22-fd88-414f-84f2-b205ddaa59f3?tab=summary"
         },
         {
@@ -548,7 +548,7 @@
         },
         {
           "id": "251319f5-598d-4fe6-ac7f-b39642ef467c",
-          "status": "UPCOMING",
+          "status": "FINAL",
           "type": null,
           "round": "Round 9",
           "roundShort": "R9",
@@ -558,13 +558,13 @@
           ],
           "isHome": true,
           "opponent": "STC South Camberwell 2nd XI",
-          "outcome": null,
+          "outcome": "WON",
           "venue": "Donnelly Recreation Reserve",
           "ground": "Oval 1",
           "suburb": "CRANBOURNE",
           "mapQuery": "Donnelly%20Recreation%20Reserve%2C%20CRANBOURNE%2C%20VIC",
-          "ourScore": null,
-          "theirScore": null,
+          "ourScore": "176 (38.2 ov)",
+          "theirScore": "140 (35.5 ov)",
           "matchCentreUrl": "https://play.cricket.com.au/match/758da12d-81b5-443e-820f-4403781e0b42?tab=summary"
         },
         {

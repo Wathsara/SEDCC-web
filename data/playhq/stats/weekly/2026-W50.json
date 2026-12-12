@@ -1,0 +1,636 @@
+{
+  "week": "2026-W50",
+  "generatedAt": "2026-12-12T10:03:34.867Z",
+  "topBatter": {
+    "playerId": "tharindu-demika",
+    "displayName": "Tharindu Demika",
+    "identifiable": true,
+    "teamSlug": "loc-1",
+    "gameId": "fd286a48-6ac0-481a-85b6-d248220ea655",
+    "round": "Round 9",
+    "date": "2026-12-12T01:30:00.000Z",
+    "opponent": "Knox City 1st XI",
+    "batting": {
+      "runs": 52,
+      "balls": 70,
+      "fours": 2,
+      "sixes": 1,
+      "strikeRate": 74.29,
+      "notOut": true,
+      "didNotBat": false
+    },
+    "bowling": null,
+    "fielding": null
+  },
+  "topBowler": {
+    "playerId": "dilhan-rahubadde-kankanange",
+    "displayName": "Dilhan Rahubadde Kankanange",
+    "identifiable": true,
+    "teamSlug": "loc-2",
+    "gameId": "251319f5-598d-4fe6-ac7f-b39642ef467c",
+    "round": "Round 9",
+    "date": "2026-12-12T01:30:00.000Z",
+    "opponent": "STC South Camberwell 2nd XI",
+    "batting": {
+      "runs": 30,
+      "balls": 24,
+      "fours": 3,
+      "sixes": 1,
+      "strikeRate": 125,
+      "notOut": false,
+      "didNotBat": false
+    },
+    "bowling": {
+      "overs": 3.5,
+      "balls": 23,
+      "maidens": 1,
+      "runs": 12,
+      "wickets": 3,
+      "economy": 3.13
+    },
+    "fielding": null
+  },
+  "performances": [
+    {
+      "playerId": null,
+      "displayName": "Asher Munasinghe",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "251319f5-598d-4fe6-ac7f-b39642ef467c",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "STC South Camberwell 2nd XI",
+      "batting": {
+        "runs": 18,
+        "balls": 32,
+        "fours": 1,
+        "sixes": 0,
+        "strikeRate": 56.25,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 4,
+        "balls": 24,
+        "maidens": 0,
+        "runs": 13,
+        "wickets": 1,
+        "economy": 3.25
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "saminda-kaviraja",
+      "displayName": "Saminda Kaviraja",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "251319f5-598d-4fe6-ac7f-b39642ef467c",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "STC South Camberwell 2nd XI",
+      "batting": {
+        "runs": 5,
+        "balls": 8,
+        "fours": 1,
+        "sixes": 0,
+        "strikeRate": 62.5,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 7,
+        "balls": 42,
+        "maidens": 1,
+        "runs": 29,
+        "wickets": 1,
+        "economy": 4.14
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "nisitha-ginigalgodage",
+      "displayName": "Nisitha Ginigalgodage",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "251319f5-598d-4fe6-ac7f-b39642ef467c",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "STC South Camberwell 2nd XI",
+      "batting": {
+        "runs": 10,
+        "balls": 42,
+        "fours": 0,
+        "sixes": 0,
+        "strikeRate": 23.81,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": null
+    },
+    {
+      "playerId": "lasitha-ekanayake",
+      "displayName": "Lasitha Ekanayake",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "251319f5-598d-4fe6-ac7f-b39642ef467c",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "STC South Camberwell 2nd XI",
+      "batting": {
+        "runs": 7,
+        "balls": 30,
+        "fours": 0,
+        "sixes": 0,
+        "strikeRate": 23.33,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 2,
+        "balls": 12,
+        "maidens": 0,
+        "runs": 15,
+        "wickets": 0,
+        "economy": 7.5
+      },
+      "fielding": {
+        "catches": 1,
+        "stumpings": 0,
+        "runOuts": 0
+      }
+    },
+    {
+      "playerId": "malith-kanahara",
+      "displayName": "Malith Kanahara",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "251319f5-598d-4fe6-ac7f-b39642ef467c",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "STC South Camberwell 2nd XI",
+      "batting": {
+        "runs": 22,
+        "balls": 26,
+        "fours": 1,
+        "sixes": 0,
+        "strikeRate": 84.62,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 6,
+        "balls": 36,
+        "maidens": 0,
+        "runs": 22,
+        "wickets": 2,
+        "economy": 3.67
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "wathsara-daluwatta",
+      "displayName": "Wathsara Daluwatta",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "251319f5-598d-4fe6-ac7f-b39642ef467c",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "STC South Camberwell 2nd XI",
+      "batting": {
+        "runs": 8,
+        "balls": 9,
+        "fours": 1,
+        "sixes": 0,
+        "strikeRate": 88.89,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 5,
+        "balls": 30,
+        "maidens": 0,
+        "runs": 19,
+        "wickets": 0,
+        "economy": 3.8
+      },
+      "fielding": {
+        "catches": 1,
+        "stumpings": 0,
+        "runOuts": 0
+      }
+    },
+    {
+      "playerId": "thaushka-herath",
+      "displayName": "Thaushka Herath",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "251319f5-598d-4fe6-ac7f-b39642ef467c",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "STC South Camberwell 2nd XI",
+      "batting": {
+        "runs": 50,
+        "balls": 50,
+        "fours": 3,
+        "sixes": 3,
+        "strikeRate": 100,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 8,
+        "balls": 48,
+        "maidens": 0,
+        "runs": 28,
+        "wickets": 2,
+        "economy": 3.5
+      },
+      "fielding": {
+        "catches": 1,
+        "stumpings": 0,
+        "runOuts": 0
+      }
+    },
+    {
+      "playerId": "yasuntha-gamalath",
+      "displayName": "Yasuntha Gamalath",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "251319f5-598d-4fe6-ac7f-b39642ef467c",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "STC South Camberwell 2nd XI",
+      "batting": {
+        "runs": 0,
+        "balls": 2,
+        "fours": 0,
+        "sixes": 0,
+        "strikeRate": 0,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": {
+        "catches": 1,
+        "stumpings": 0,
+        "runOuts": 0
+      }
+    },
+    {
+      "playerId": "harsha-munasinghe",
+      "displayName": "Harsha Munasinghe",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "251319f5-598d-4fe6-ac7f-b39642ef467c",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "STC South Camberwell 2nd XI",
+      "batting": {
+        "runs": 3,
+        "balls": 3,
+        "fours": 0,
+        "sixes": 0,
+        "strikeRate": 100,
+        "notOut": true,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": null
+    },
+    {
+      "playerId": "dilhan-rahubadde-kankanange",
+      "displayName": "Dilhan Rahubadde Kankanange",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "251319f5-598d-4fe6-ac7f-b39642ef467c",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "STC South Camberwell 2nd XI",
+      "batting": {
+        "runs": 30,
+        "balls": 24,
+        "fours": 3,
+        "sixes": 1,
+        "strikeRate": 125,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 3.5,
+        "balls": 23,
+        "maidens": 1,
+        "runs": 12,
+        "wickets": 3,
+        "economy": 3.13
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "aruna-perera",
+      "displayName": "Aruna Perera",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "251319f5-598d-4fe6-ac7f-b39642ef467c",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "STC South Camberwell 2nd XI",
+      "batting": {
+        "runs": 12,
+        "balls": 14,
+        "fours": 2,
+        "sixes": 0,
+        "strikeRate": 85.71,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": {
+        "catches": 1,
+        "stumpings": 0,
+        "runOuts": 0
+      }
+    },
+    {
+      "playerId": null,
+      "displayName": "Fill-in player",
+      "identifiable": false,
+      "teamSlug": "loc-1",
+      "gameId": "fd286a48-6ac0-481a-85b6-d248220ea655",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "Knox City 1st XI",
+      "batting": {
+        "runs": 1,
+        "balls": 3,
+        "fours": 0,
+        "sixes": 0,
+        "strikeRate": 33.33,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 8,
+        "balls": 48,
+        "maidens": 0,
+        "runs": 32,
+        "wickets": 3,
+        "economy": 4
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "thisura-waduge",
+      "displayName": "Thisura Waduge",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "fd286a48-6ac0-481a-85b6-d248220ea655",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "Knox City 1st XI",
+      "batting": {
+        "runs": 14,
+        "balls": 27,
+        "fours": 2,
+        "sixes": 0,
+        "strikeRate": 51.85,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": null
+    },
+    {
+      "playerId": "tharindu-demika",
+      "displayName": "Tharindu Demika",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "fd286a48-6ac0-481a-85b6-d248220ea655",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "Knox City 1st XI",
+      "batting": {
+        "runs": 52,
+        "balls": 70,
+        "fours": 2,
+        "sixes": 1,
+        "strikeRate": 74.29,
+        "notOut": true,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": null
+    },
+    {
+      "playerId": "buwaneka-wakishta",
+      "displayName": "Buwaneka Wakishta",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "fd286a48-6ac0-481a-85b6-d248220ea655",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "Knox City 1st XI",
+      "batting": {
+        "runs": 6,
+        "balls": 11,
+        "fours": 0,
+        "sixes": 0,
+        "strikeRate": 54.55,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 6,
+        "balls": 36,
+        "maidens": 0,
+        "runs": 18,
+        "wickets": 2,
+        "economy": 3
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "pasindu-sunilchandra",
+      "displayName": "Pasindu Sunilchandra",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "fd286a48-6ac0-481a-85b6-d248220ea655",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "Knox City 1st XI",
+      "batting": {
+        "runs": 1,
+        "balls": 3,
+        "fours": 0,
+        "sixes": 0,
+        "strikeRate": 33.33,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 5.3,
+        "balls": 33,
+        "maidens": 0,
+        "runs": 21,
+        "wickets": 2,
+        "economy": 3.82
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "dinuth-deerasooriya",
+      "displayName": "Dinuth Deerasooriya",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "fd286a48-6ac0-481a-85b6-d248220ea655",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "Knox City 1st XI",
+      "batting": {
+        "runs": 0,
+        "balls": 0,
+        "fours": 0,
+        "sixes": 0,
+        "strikeRate": 0,
+        "notOut": true,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 8,
+        "balls": 48,
+        "maidens": 0,
+        "runs": 35,
+        "wickets": 0,
+        "economy": 4.38
+      },
+      "fielding": {
+        "catches": 0,
+        "stumpings": 0,
+        "runOuts": 1
+      }
+    },
+    {
+      "playerId": "janaka-don",
+      "displayName": "Janaka Don",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "fd286a48-6ac0-481a-85b6-d248220ea655",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "Knox City 1st XI",
+      "batting": {
+        "runs": 10,
+        "balls": 10,
+        "fours": 1,
+        "sixes": 0,
+        "strikeRate": 100,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": null
+    },
+    {
+      "playerId": "yasindu-hendavitharana",
+      "displayName": "Yasindu Hendavitharana",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "fd286a48-6ac0-481a-85b6-d248220ea655",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "Knox City 1st XI",
+      "batting": {
+        "runs": 6,
+        "balls": 18,
+        "fours": 0,
+        "sixes": 0,
+        "strikeRate": 33.33,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": {
+        "catches": 1,
+        "stumpings": 0,
+        "runOuts": 0
+      }
+    },
+    {
+      "playerId": null,
+      "displayName": "Rajitha Anuruddha Jayasekara Hewa Geeganage",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "fd286a48-6ac0-481a-85b6-d248220ea655",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "Knox City 1st XI",
+      "batting": {
+        "runs": 14,
+        "balls": 17,
+        "fours": 1,
+        "sixes": 0,
+        "strikeRate": 82.35,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": null
+    },
+    {
+      "playerId": "yadeesha-deerasooriya",
+      "displayName": "Yadeesha Deerasooriya",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "fd286a48-6ac0-481a-85b6-d248220ea655",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "Knox City 1st XI",
+      "batting": {
+        "runs": 21,
+        "balls": 21,
+        "fours": 2,
+        "sixes": 0,
+        "strikeRate": 100,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 5,
+        "balls": 30,
+        "maidens": 0,
+        "runs": 22,
+        "wickets": 0,
+        "economy": 4.4
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "santhuka-de-silva",
+      "displayName": "Santhuka De Silva",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "fd286a48-6ac0-481a-85b6-d248220ea655",
+      "round": "Round 9",
+      "date": "2026-12-12T01:30:00.000Z",
+      "opponent": "Knox City 1st XI",
+      "batting": {
+        "runs": 46,
+        "balls": 76,
+        "fours": 3,
+        "sixes": 0,
+        "strikeRate": 60.53,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 3,
+        "balls": 18,
+        "maidens": 0,
+        "runs": 22,
+        "wickets": 2,
+        "economy": 7.33
+      },
+      "fielding": null
+    }
+  ]
+}

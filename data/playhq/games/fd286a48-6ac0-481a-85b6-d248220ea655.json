@@ -1,0 +1,2590 @@
+{
+  "id": "fd286a48-6ac0-481a-85b6-d248220ea655",
+  "gradeId": "c6d23fbe-698c-4244-88c0-107c8be49b79",
+  "grade": {
+    "id": "c6d23fbe-698c-4244-88c0-107c8be49b79",
+    "name": "13. LOC 1 McCarthy Shield"
+  },
+  "organisation": {
+    "id": "05ee99c2-3e3e-481f-aee1-dcbdaaf6bc87",
+    "name": "Eastern Cricket Association"
+  },
+  "round": {
+    "id": "a6e089fb-119b-4f00-92ce-7516b2ad518e",
+    "name": "Round 9",
+    "abbreviatedName": "R9",
+    "isFinalRound": false
+  },
+  "status": "FINAL",
+  "type": "oneDay",
+  "schedule": [
+    {
+      "day": null,
+      "dateTime": "2026-12-12T01:30:00.000Z",
+      "playingSurfaceId": "ea0da727-1007-4a93-b93a-49ccdc3d92bb"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "5a2c9d87-21ff-4ca6-9be1-034dad9bae77",
+      "firstName": "Rajitha Anuruddha Jayasekara",
+      "lastName": "Hewa Geeganage",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": true,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "bd472946-1862-4f2f-ba86-9799d58ede2e",
+      "firstName": "Kimiren",
+      "lastName": "Chetty",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": true,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "17606286-9310-4be3-815c-49500d8ada4d",
+      "playerPosition": null
+    },
+    {
+      "id": "57a7385f-5624-4ed8-803e-45f80bcfdf10",
+      "firstName": "Berchmans",
+      "lastName": "Marcelline",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": true,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "17606286-9310-4be3-815c-49500d8ada4d",
+      "playerPosition": null
+    },
+    {
+      "id": "5fdbd1a8-616a-4890-af22-cc9a5a562ace",
+      "firstName": "Stanislas",
+      "lastName": "Consalas",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": true,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "17606286-9310-4be3-815c-49500d8ada4d",
+      "playerPosition": null
+    },
+    {
+      "id": "02aab79d-7011-4712-af9d-4b4489bb398e",
+      "firstName": null,
+      "lastName": null,
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": true,
+      "isRegisteredPlayer": false,
+      "visible": false,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "7ca443a5-bec6-49e2-93be-643d4e08488a",
+      "firstName": "Thisura",
+      "lastName": "Waduge",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "81ce6ea6-3f03-45d6-a7a3-ea238f4e5037",
+      "firstName": "Janaka",
+      "lastName": "Muthukumarana",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "6010938c-5d22-4052-bf95-b7a023a96546",
+      "firstName": "Tharindu",
+      "lastName": "Samaranayake",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "f5be3308-f20c-40c9-80b8-cd96b96e5da6",
+      "firstName": "Buwaneka",
+      "lastName": "Wakishta",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "5739ec5e-8f9d-4acd-8c7a-739abde34889",
+      "firstName": "Pasindu",
+      "lastName": "Sunilchandra",
+      "captainRole": "VICE_CAPTAIN",
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "af3e6313-29ba-40fa-a46d-1d0292374fad",
+      "firstName": "Dinuth",
+      "lastName": "Deerasooriya",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "8c459011-44c9-429e-b8de-47b52cebdf24",
+      "firstName": "Janaka",
+      "lastName": "Lokubalasuriyage Don",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "185ab853-8710-40e0-b24d-163a67346598",
+      "firstName": "Yasindu",
+      "lastName": "Hendavitharana",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "c163f1f2-725d-449e-9557-182cf732e7e3",
+      "firstName": "Yadeesha",
+      "lastName": "Deerasooriya",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "f4ca4615-7bde-416d-ad81-c5bc99c4f270",
+      "firstName": "Santhuka",
+      "lastName": "De Silva",
+      "captainRole": "CAPTAIN",
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "playerPosition": null
+    },
+    {
+      "id": "2d4eb594-371d-4677-a2ab-6a75fcc76d19",
+      "firstName": "Noel",
+      "lastName": "Pathmathasan",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "17606286-9310-4be3-815c-49500d8ada4d",
+      "playerPosition": null
+    },
+    {
+      "id": "e35615de-ca80-47ac-9cc6-8b2cb2e6ec8f",
+      "firstName": "Sutharjanan",
+      "lastName": "Gopal",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "17606286-9310-4be3-815c-49500d8ada4d",
+      "playerPosition": null
+    },
+    {
+      "id": "b8c5b51a-e094-4b38-b3eb-107d9c54b234",
+      "firstName": "Baheerathan",
+      "lastName": "Ganesharatnam",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "17606286-9310-4be3-815c-49500d8ada4d",
+      "playerPosition": null
+    },
+    {
+      "id": "888e12fa-1187-4d23-9a1d-f5d41556bc2b",
+      "firstName": "Sion",
+      "lastName": "Botha",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "17606286-9310-4be3-815c-49500d8ada4d",
+      "playerPosition": null
+    },
+    {
+      "id": "f47db154-ab88-4bcf-b1e0-c4b3f2178f16",
+      "firstName": "Sunil",
+      "lastName": "Mamgain",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "17606286-9310-4be3-815c-49500d8ada4d",
+      "playerPosition": null
+    },
+    {
+      "id": "77f37bbe-9d1d-4450-a378-862435446f1f",
+      "firstName": "Aathavan",
+      "lastName": "Thiagaraja",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "17606286-9310-4be3-815c-49500d8ada4d",
+      "playerPosition": null
+    },
+    {
+      "id": "04e7620a-f73e-4ba6-ac71-17baec2a1005",
+      "firstName": "Yousuf",
+      "lastName": "Ilham",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "17606286-9310-4be3-815c-49500d8ada4d",
+      "playerPosition": null
+    },
+    {
+      "id": "62b6cece-aecc-4379-b3fa-31810a905ecb",
+      "firstName": "Raza",
+      "lastName": "Ahmed",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "17606286-9310-4be3-815c-49500d8ada4d",
+      "playerPosition": null
+    },
+    {
+      "id": "6424d20d-19be-4344-8134-6911b1dbd809",
+      "firstName": "Nagarajah",
+      "lastName": "Vigithan",
+      "captainRole": null,
+      "playerNumber": null,
+      "isFillIn": false,
+      "isRegisteredPlayer": true,
+      "visible": true,
+      "roleType": "Player",
+      "teamId": "17606286-9310-4be3-815c-49500d8ada4d",
+      "playerPosition": null
+    }
+  ],
+  "teams": [
+    {
+      "id": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+      "name": "South Eastern Dreamers 1st XI",
+      "isHomeTeam": false,
+      "outcome": "WON",
+      "organisation": {
+        "id": "3e34387e-2fd6-48b6-8318-9659939e2c29",
+        "name": "South Eastern Dreamers Cricket Club"
+      }
+    },
+    {
+      "id": "17606286-9310-4be3-815c-49500d8ada4d",
+      "name": "Knox City 1st XI",
+      "isHomeTeam": true,
+      "outcome": "LOST",
+      "organisation": {
+        "id": "7f263fe9-71e8-4e71-a6f1-343becedd93b",
+        "name": "Knox City Cricket Club"
+      }
+    }
+  ],
+  "coinToss": {
+    "winningTeamId": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+    "preference": "BAT"
+  },
+  "periods": [
+    {
+      "id": "2fa6b993-5feb-4966-ae99-9a4cf48cc43f",
+      "name": "FIRST_INNINGS",
+      "sequenceNo": 1,
+      "teams": [
+        {
+          "id": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+          "discipline": "BATTING",
+          "status": null,
+          "statistics": [
+            {
+              "type": "TOTALS",
+              "value": 206
+            },
+            {
+              "type": "EXTRA_WIDES",
+              "value": 19
+            },
+            {
+              "type": "EXTRA_PENALTY_RUNS",
+              "value": 0
+            },
+            {
+              "type": "EXTRA_NO_BALLS",
+              "value": 3
+            },
+            {
+              "type": "EXTRA_LEG_BYES",
+              "value": 5
+            },
+            {
+              "type": "EXTRA_BYES",
+              "value": 8
+            },
+            {
+              "type": "TOTAL_EXTRAS",
+              "value": 35
+            },
+            {
+              "type": "TOTAL_OVERS",
+              "value": 40
+            },
+            {
+              "type": "TOTAL_SCORE",
+              "value": 206
+            },
+            {
+              "type": "TOTAL_OUTS",
+              "value": 9
+            },
+            {
+              "type": "OVER_LIMIT",
+              "value": 40
+            },
+            {
+              "type": "RUN_RATE",
+              "value": 5.15
+            }
+          ],
+          "appearances": [
+            {
+              "id": "02aab79d-7011-4712-af9d-4b4489bb398e",
+              "displayOrder": 9,
+              "status": "OUT",
+              "statistics": [
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 1
+                },
+                {
+                  "type": "SIXES",
+                  "value": 0
+                },
+                {
+                  "type": "FOURS",
+                  "value": 0
+                },
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 33.33
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "id": "7ca443a5-bec6-49e2-93be-643d4e08488a",
+              "displayOrder": 4,
+              "status": "OUT",
+              "statistics": [
+                {
+                  "type": "FOURS",
+                  "value": 2
+                },
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 51.85
+                },
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 14
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 27
+                },
+                {
+                  "type": "SIXES",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "id": "81ce6ea6-3f03-45d6-a7a3-ea238f4e5037",
+              "displayOrder": 12,
+              "status": "DID_NOT_BAT",
+              "statistics": []
+            },
+            {
+              "id": "6010938c-5d22-4052-bf95-b7a023a96546",
+              "displayOrder": 6,
+              "status": "NOT_OUT",
+              "statistics": [
+                {
+                  "type": "FOURS",
+                  "value": 2
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 70
+                },
+                {
+                  "type": "SIXES",
+                  "value": 1
+                },
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 52
+                },
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 74.28
+                }
+              ]
+            },
+            {
+              "id": "f5be3308-f20c-40c9-80b8-cd96b96e5da6",
+              "displayOrder": 5,
+              "status": "OUT",
+              "statistics": [
+                {
+                  "type": "BALLS_FACED",
+                  "value": 11
+                },
+                {
+                  "type": "SIXES",
+                  "value": 0
+                },
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 54.54
+                },
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 6
+                },
+                {
+                  "type": "FOURS",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "id": "5739ec5e-8f9d-4acd-8c7a-739abde34889",
+              "displayOrder": 7,
+              "status": "OUT",
+              "statistics": [
+                {
+                  "type": "FOURS",
+                  "value": 0
+                },
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 33.33
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 3
+                },
+                {
+                  "type": "SIXES",
+                  "value": 0
+                },
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": "af3e6313-29ba-40fa-a46d-1d0292374fad",
+              "displayOrder": 11,
+              "status": "NOT_OUT",
+              "statistics": [
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 0
+                },
+                {
+                  "type": "FOURS",
+                  "value": 0
+                },
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 0
+                },
+                {
+                  "type": "SIXES",
+                  "value": 0
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "id": "8c459011-44c9-429e-b8de-47b52cebdf24",
+              "displayOrder": 2,
+              "status": "OUT",
+              "statistics": [
+                {
+                  "type": "SIXES",
+                  "value": 0
+                },
+                {
+                  "type": "FOURS",
+                  "value": 1
+                },
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 10
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 10
+                },
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 100
+                }
+              ]
+            },
+            {
+              "id": "185ab853-8710-40e0-b24d-163a67346598",
+              "displayOrder": 1,
+              "status": "OUT",
+              "statistics": [
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 33.33
+                },
+                {
+                  "type": "SIXES",
+                  "value": 0
+                },
+                {
+                  "type": "FOURS",
+                  "value": 0
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 18
+                },
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 6
+                }
+              ]
+            },
+            {
+              "id": "5a2c9d87-21ff-4ca6-9be1-034dad9bae77",
+              "displayOrder": 10,
+              "status": "OUT",
+              "statistics": [
+                {
+                  "type": "FOURS",
+                  "value": 1
+                },
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 14
+                },
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 82.35
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 17
+                },
+                {
+                  "type": "SIXES",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "id": "c163f1f2-725d-449e-9557-182cf732e7e3",
+              "displayOrder": 8,
+              "status": "OUT",
+              "statistics": [
+                {
+                  "type": "FOURS",
+                  "value": 2
+                },
+                {
+                  "type": "SIXES",
+                  "value": 0
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 21
+                },
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 21
+                },
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 100
+                }
+              ]
+            },
+            {
+              "id": "f4ca4615-7bde-416d-ad81-c5bc99c4f270",
+              "displayOrder": 3,
+              "status": "OUT",
+              "statistics": [
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 60.52
+                },
+                {
+                  "type": "FOURS",
+                  "value": 3
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 76
+                },
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 46
+                },
+                {
+                  "type": "SIXES",
+                  "value": 0
+                }
+              ]
+            }
+          ],
+          "fallOfWickets": [
+            {
+              "sequenceNo": 1,
+              "appearanceId": "8c459011-44c9-429e-b8de-47b52cebdf24",
+              "runs": 18,
+              "over": 3.6,
+              "batterScore": 10
+            },
+            {
+              "sequenceNo": 2,
+              "appearanceId": "185ab853-8710-40e0-b24d-163a67346598",
+              "runs": 21,
+              "over": 4.6,
+              "batterScore": 6
+            },
+            {
+              "sequenceNo": 3,
+              "appearanceId": "7ca443a5-bec6-49e2-93be-643d4e08488a",
+              "runs": 55,
+              "over": 13.2,
+              "batterScore": 14
+            },
+            {
+              "sequenceNo": 4,
+              "appearanceId": "f5be3308-f20c-40c9-80b8-cd96b96e5da6",
+              "runs": 75,
+              "over": 16.6,
+              "batterScore": 6
+            },
+            {
+              "sequenceNo": 5,
+              "appearanceId": "f4ca4615-7bde-416d-ad81-c5bc99c4f270",
+              "runs": 126,
+              "over": 27.3,
+              "batterScore": 46
+            },
+            {
+              "sequenceNo": 6,
+              "appearanceId": "5739ec5e-8f9d-4acd-8c7a-739abde34889",
+              "runs": 129,
+              "over": 28.3,
+              "batterScore": 1
+            },
+            {
+              "sequenceNo": 7,
+              "appearanceId": "c163f1f2-725d-449e-9557-182cf732e7e3",
+              "runs": 156,
+              "over": 32.4,
+              "batterScore": 21
+            },
+            {
+              "sequenceNo": 8,
+              "appearanceId": "02aab79d-7011-4712-af9d-4b4489bb398e",
+              "runs": 159,
+              "over": 33.5,
+              "batterScore": 1
+            },
+            {
+              "sequenceNo": 9,
+              "appearanceId": "5a2c9d87-21ff-4ca6-9be1-034dad9bae77",
+              "runs": 202,
+              "over": 39.3,
+              "batterScore": 14
+            }
+          ],
+          "partnerships": [
+            {
+              "batters": [
+                {
+                  "appearanceId": "185ab853-8710-40e0-b24d-163a67346598",
+                  "runs": 5,
+                  "ballsFaced": 16
+                },
+                {
+                  "appearanceId": "8c459011-44c9-429e-b8de-47b52cebdf24",
+                  "runs": 10,
+                  "ballsFaced": 10
+                }
+              ],
+              "wicketNumber": 1,
+              "runs": 18,
+              "ballsFaced": 26,
+              "extras": 3,
+              "endReason": "DISMISSAL",
+              "departedAppearanceId": "8c459011-44c9-429e-b8de-47b52cebdf24"
+            },
+            {
+              "batters": [
+                {
+                  "appearanceId": "185ab853-8710-40e0-b24d-163a67346598",
+                  "runs": 1,
+                  "ballsFaced": 2
+                },
+                {
+                  "appearanceId": "f4ca4615-7bde-416d-ad81-c5bc99c4f270",
+                  "runs": 0,
+                  "ballsFaced": 5
+                }
+              ],
+              "wicketNumber": 2,
+              "runs": 3,
+              "ballsFaced": 7,
+              "extras": 2,
+              "endReason": "DISMISSAL",
+              "departedAppearanceId": "185ab853-8710-40e0-b24d-163a67346598"
+            },
+            {
+              "batters": [
+                {
+                  "appearanceId": "f4ca4615-7bde-416d-ad81-c5bc99c4f270",
+                  "runs": 12,
+                  "ballsFaced": 28
+                },
+                {
+                  "appearanceId": "7ca443a5-bec6-49e2-93be-643d4e08488a",
+                  "runs": 14,
+                  "ballsFaced": 27
+                }
+              ],
+              "wicketNumber": 3,
+              "runs": 34,
+              "ballsFaced": 55,
+              "extras": 8,
+              "endReason": "DISMISSAL",
+              "departedAppearanceId": "7ca443a5-bec6-49e2-93be-643d4e08488a"
+            },
+            {
+              "batters": [
+                {
+                  "appearanceId": "f4ca4615-7bde-416d-ad81-c5bc99c4f270",
+                  "runs": 9,
+                  "ballsFaced": 12
+                },
+                {
+                  "appearanceId": "f5be3308-f20c-40c9-80b8-cd96b96e5da6",
+                  "runs": 6,
+                  "ballsFaced": 11
+                }
+              ],
+              "wicketNumber": 4,
+              "runs": 20,
+              "ballsFaced": 23,
+              "extras": 5,
+              "endReason": "DISMISSAL",
+              "departedAppearanceId": "f5be3308-f20c-40c9-80b8-cd96b96e5da6"
+            },
+            {
+              "batters": [
+                {
+                  "appearanceId": "f4ca4615-7bde-416d-ad81-c5bc99c4f270",
+                  "runs": 25,
+                  "ballsFaced": 31
+                },
+                {
+                  "appearanceId": "6010938c-5d22-4052-bf95-b7a023a96546",
+                  "runs": 23,
+                  "ballsFaced": 35
+                }
+              ],
+              "wicketNumber": 5,
+              "runs": 51,
+              "ballsFaced": 66,
+              "extras": 3,
+              "endReason": "DISMISSAL",
+              "departedAppearanceId": "f4ca4615-7bde-416d-ad81-c5bc99c4f270"
+            },
+            {
+              "batters": [
+                {
+                  "appearanceId": "6010938c-5d22-4052-bf95-b7a023a96546",
+                  "runs": 2,
+                  "ballsFaced": 3
+                },
+                {
+                  "appearanceId": "5739ec5e-8f9d-4acd-8c7a-739abde34889",
+                  "runs": 1,
+                  "ballsFaced": 3
+                }
+              ],
+              "wicketNumber": 6,
+              "runs": 3,
+              "ballsFaced": 6,
+              "extras": 0,
+              "endReason": "DISMISSAL",
+              "departedAppearanceId": "5739ec5e-8f9d-4acd-8c7a-739abde34889"
+            },
+            {
+              "batters": [
+                {
+                  "appearanceId": "6010938c-5d22-4052-bf95-b7a023a96546",
+                  "runs": 2,
+                  "ballsFaced": 5
+                },
+                {
+                  "appearanceId": "c163f1f2-725d-449e-9557-182cf732e7e3",
+                  "runs": 21,
+                  "ballsFaced": 21
+                }
+              ],
+              "wicketNumber": 7,
+              "runs": 27,
+              "ballsFaced": 26,
+              "extras": 4,
+              "endReason": "DISMISSAL",
+              "departedAppearanceId": "c163f1f2-725d-449e-9557-182cf732e7e3"
+            },
+            {
+              "batters": [
+                {
+                  "appearanceId": "6010938c-5d22-4052-bf95-b7a023a96546",
+                  "runs": 1,
+                  "ballsFaced": 4
+                },
+                {
+                  "appearanceId": "02aab79d-7011-4712-af9d-4b4489bb398e",
+                  "runs": 1,
+                  "ballsFaced": 3
+                }
+              ],
+              "wicketNumber": 8,
+              "runs": 3,
+              "ballsFaced": 7,
+              "extras": 1,
+              "endReason": "DISMISSAL",
+              "departedAppearanceId": "02aab79d-7011-4712-af9d-4b4489bb398e"
+            },
+            {
+              "batters": [
+                {
+                  "appearanceId": "6010938c-5d22-4052-bf95-b7a023a96546",
+                  "runs": 20,
+                  "ballsFaced": 20
+                },
+                {
+                  "appearanceId": "5a2c9d87-21ff-4ca6-9be1-034dad9bae77",
+                  "runs": 14,
+                  "ballsFaced": 17
+                }
+              ],
+              "wicketNumber": 9,
+              "runs": 43,
+              "ballsFaced": 37,
+              "extras": 9,
+              "endReason": "DISMISSAL",
+              "departedAppearanceId": "5a2c9d87-21ff-4ca6-9be1-034dad9bae77"
+            },
+            {
+              "batters": [
+                {
+                  "appearanceId": "6010938c-5d22-4052-bf95-b7a023a96546",
+                  "runs": 4,
+                  "ballsFaced": 3
+                },
+                {
+                  "appearanceId": "af3e6313-29ba-40fa-a46d-1d0292374fad",
+                  "runs": 0,
+                  "ballsFaced": 0
+                }
+              ],
+              "wicketNumber": 10,
+              "runs": 4,
+              "ballsFaced": 3,
+              "extras": 0,
+              "endReason": "INNINGS_END",
+              "departedAppearanceId": null
+            }
+          ]
+        },
+        {
+          "id": "17606286-9310-4be3-815c-49500d8ada4d",
+          "discipline": "BOWLING",
+          "status": null,
+          "statistics": [],
+          "appearances": [
+            {
+              "id": "bd472946-1862-4f2f-ba86-9799d58ede2e",
+              "displayOrder": 7,
+              "status": null,
+              "statistics": [
+                {
+                  "type": "MAIDENS",
+                  "value": 0
+                },
+                {
+                  "type": "HAT_TRICKS",
+                  "value": 0
+                },
+                {
+                  "type": "WICKETS",
+                  "value": 1
+                },
+                {
+                  "type": "WIDES",
+                  "value": 0
+                },
+                {
+                  "type": "NO_BALLS",
+                  "value": 0
+                },
+                {
+                  "type": "RUNS",
+                  "value": 18
+                },
+                {
+                  "type": "ECONOMY",
+                  "value": 6
+                },
+                {
+                  "type": "OVERS",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "id": "2d4eb594-371d-4677-a2ab-6a75fcc76d19",
+              "displayOrder": 3,
+              "status": null,
+              "statistics": [
+                {
+                  "type": "NO_BALLS",
+                  "value": 1
+                },
+                {
+                  "type": "ECONOMY",
+                  "value": 3.85
+                },
+                {
+                  "type": "RUNS",
+                  "value": 27
+                },
+                {
+                  "type": "WIDES",
+                  "value": 2
+                },
+                {
+                  "type": "WICKETS",
+                  "value": 1
+                },
+                {
+                  "type": "HAT_TRICKS",
+                  "value": 0
+                },
+                {
+                  "type": "MAIDENS",
+                  "value": 0
+                },
+                {
+                  "type": "OVERS",
+                  "value": 7
+                }
+              ]
+            },
+            {
+              "id": "b8c5b51a-e094-4b38-b3eb-107d9c54b234",
+              "displayOrder": 1,
+              "status": null,
+              "statistics": [
+                {
+                  "type": "STUMPINGS",
+                  "value": 0
+                },
+                {
+                  "type": "RUNS",
+                  "value": 30
+                },
+                {
+                  "type": "HAT_TRICKS",
+                  "value": 0
+                },
+                {
+                  "type": "CATCHES_AS_FIELDER",
+                  "value": 0
+                },
+                {
+                  "type": "MAIDENS",
+                  "value": 0
+                },
+                {
+                  "type": "RUN_OUTS_ASSISTED",
+                  "value": 1
+                },
+                {
+                  "type": "RUN_OUTS_UNASSISTED",
+                  "value": 0
+                },
+                {
+                  "type": "TOTAL_CATCHES",
+                  "value": 0
+                },
+                {
+                  "type": "NO_BALLS",
+                  "value": 0
+                },
+                {
+                  "type": "TOTAL_RUN_OUTS",
+                  "value": 1
+                },
+                {
+                  "type": "WICKETS",
+                  "value": 1
+                },
+                {
+                  "type": "WIDES",
+                  "value": 2
+                },
+                {
+                  "type": "ECONOMY",
+                  "value": 4.28
+                },
+                {
+                  "type": "CATCHES_AS_WICKET_KEEPER",
+                  "value": 0
+                },
+                {
+                  "type": "OVERS",
+                  "value": 7
+                }
+              ]
+            },
+            {
+              "id": "888e12fa-1187-4d23-9a1d-f5d41556bc2b",
+              "displayOrder": 2,
+              "status": null,
+              "statistics": [
+                {
+                  "type": "HAT_TRICKS",
+                  "value": 0
+                },
+                {
+                  "type": "RUNS",
+                  "value": 41
+                },
+                {
+                  "type": "OVERS",
+                  "value": 8
+                },
+                {
+                  "type": "MAIDENS",
+                  "value": 0
+                },
+                {
+                  "type": "WIDES",
+                  "value": 6
+                },
+                {
+                  "type": "ECONOMY",
+                  "value": 5.12
+                },
+                {
+                  "type": "NO_BALLS",
+                  "value": 0
+                },
+                {
+                  "type": "WICKETS",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "id": "77f37bbe-9d1d-4450-a378-862435446f1f",
+              "displayOrder": 4,
+              "status": null,
+              "statistics": [
+                {
+                  "type": "RUNS",
+                  "value": 30
+                },
+                {
+                  "type": "NO_BALLS",
+                  "value": 2
+                },
+                {
+                  "type": "WIDES",
+                  "value": 4
+                },
+                {
+                  "type": "ECONOMY",
+                  "value": 5
+                },
+                {
+                  "type": "WICKETS",
+                  "value": 1
+                },
+                {
+                  "type": "HAT_TRICKS",
+                  "value": 0
+                },
+                {
+                  "type": "MAIDENS",
+                  "value": 1
+                },
+                {
+                  "type": "OVERS",
+                  "value": 6
+                }
+              ]
+            },
+            {
+              "id": "04e7620a-f73e-4ba6-ac71-17baec2a1005",
+              "displayOrder": 6,
+              "status": null,
+              "statistics": [
+                {
+                  "type": "RUNS",
+                  "value": 14
+                },
+                {
+                  "type": "WIDES",
+                  "value": 0
+                },
+                {
+                  "type": "MAIDENS",
+                  "value": 0
+                },
+                {
+                  "type": "OVERS",
+                  "value": 3
+                },
+                {
+                  "type": "HAT_TRICKS",
+                  "value": 0
+                },
+                {
+                  "type": "ECONOMY",
+                  "value": 4.66
+                },
+                {
+                  "type": "NO_BALLS",
+                  "value": 0
+                },
+                {
+                  "type": "WICKETS",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "id": "62b6cece-aecc-4379-b3fa-31810a905ecb",
+              "displayOrder": 5,
+              "status": null,
+              "statistics": [
+                {
+                  "type": "HAT_TRICKS",
+                  "value": 0
+                },
+                {
+                  "type": "OVERS",
+                  "value": 6
+                },
+                {
+                  "type": "MAIDENS",
+                  "value": 0
+                },
+                {
+                  "type": "WIDES",
+                  "value": 5
+                },
+                {
+                  "type": "ECONOMY",
+                  "value": 5.5
+                },
+                {
+                  "type": "WICKETS",
+                  "value": 1
+                },
+                {
+                  "type": "RUNS",
+                  "value": 33
+                },
+                {
+                  "type": "NO_BALLS",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "id": "6424d20d-19be-4344-8134-6911b1dbd809",
+              "displayOrder": 0,
+              "status": null,
+              "statistics": [
+                {
+                  "type": "CATCHES_AS_FIELDER",
+                  "value": 0
+                },
+                {
+                  "type": "CATCHES_AS_WICKET_KEEPER",
+                  "value": 0
+                },
+                {
+                  "type": "TOTAL_CATCHES",
+                  "value": 0
+                },
+                {
+                  "type": "STUMPINGS",
+                  "value": 0
+                },
+                {
+                  "type": "RUN_OUTS_ASSISTED",
+                  "value": 1
+                },
+                {
+                  "type": "RUN_OUTS_UNASSISTED",
+                  "value": 0
+                },
+                {
+                  "type": "TOTAL_RUN_OUTS",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "fallOfWickets": null
+        }
+      ],
+      "sharedStatistics": [
+        {
+          "type": "RUN_OUT",
+          "appearances": [
+            {
+              "id": "6424d20d-19be-4344-8134-6911b1dbd809",
+              "role": "ASSISTANT_FIELDING"
+            },
+            {
+              "id": "5a2c9d87-21ff-4ca6-9be1-034dad9bae77",
+              "role": "BATTING"
+            },
+            {
+              "id": "b8c5b51a-e094-4b38-b3eb-107d9c54b234",
+              "role": "FIELDING"
+            }
+          ]
+        },
+        {
+          "type": "CAUGHT",
+          "appearances": [
+            {
+              "id": "5739ec5e-8f9d-4acd-8c7a-739abde34889",
+              "role": "BATTING"
+            },
+            {
+              "id": "04e7620a-f73e-4ba6-ac71-17baec2a1005",
+              "role": "BOWLING"
+            }
+          ]
+        },
+        {
+          "type": "BOWLED",
+          "appearances": [
+            {
+              "id": "bd472946-1862-4f2f-ba86-9799d58ede2e",
+              "role": "BOWLING"
+            },
+            {
+              "id": "02aab79d-7011-4712-af9d-4b4489bb398e",
+              "role": "BATTING"
+            }
+          ]
+        },
+        {
+          "type": "BOWLED",
+          "appearances": [
+            {
+              "id": "c163f1f2-725d-449e-9557-182cf732e7e3",
+              "role": "BATTING"
+            },
+            {
+              "id": "888e12fa-1187-4d23-9a1d-f5d41556bc2b",
+              "role": "BOWLING"
+            }
+          ]
+        },
+        {
+          "type": "LEG_BEFORE_WICKET",
+          "appearances": [
+            {
+              "id": "77f37bbe-9d1d-4450-a378-862435446f1f",
+              "role": "BOWLING"
+            },
+            {
+              "id": "7ca443a5-bec6-49e2-93be-643d4e08488a",
+              "role": "BATTING"
+            }
+          ]
+        },
+        {
+          "type": "BOWLED",
+          "appearances": [
+            {
+              "id": "185ab853-8710-40e0-b24d-163a67346598",
+              "role": "BATTING"
+            },
+            {
+              "id": "b8c5b51a-e094-4b38-b3eb-107d9c54b234",
+              "role": "BOWLING"
+            }
+          ]
+        },
+        {
+          "type": "BOWLED",
+          "appearances": [
+            {
+              "id": "2d4eb594-371d-4677-a2ab-6a75fcc76d19",
+              "role": "BOWLING"
+            },
+            {
+              "id": "f5be3308-f20c-40c9-80b8-cd96b96e5da6",
+              "role": "BATTING"
+            }
+          ]
+        },
+        {
+          "type": "CAUGHT",
+          "appearances": [
+            {
+              "id": "62b6cece-aecc-4379-b3fa-31810a905ecb",
+              "role": "BOWLING"
+            },
+            {
+              "id": "f4ca4615-7bde-416d-ad81-c5bc99c4f270",
+              "role": "BATTING"
+            }
+          ]
+        },
+        {
+          "type": "BOWLED",
+          "appearances": [
+            {
+              "id": "888e12fa-1187-4d23-9a1d-f5d41556bc2b",
+              "role": "BOWLING"
+            },
+            {
+              "id": "8c459011-44c9-429e-b8de-47b52cebdf24",
+              "role": "BATTING"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b9ec32e2-bc3c-4467-8527-1b66481e040a",
+      "name": "FIRST_INNINGS",
+      "sequenceNo": 2,
+      "teams": [
+        {
+          "id": "235135a4-6aa6-48d3-8da8-24b20b05b7e8",
+          "discipline": "BOWLING",
+          "status": null,
+          "statistics": [],
+          "appearances": [
+            {
+              "id": "02aab79d-7011-4712-af9d-4b4489bb398e",
+              "displayOrder": 3,
+              "status": null,
+              "statistics": [
+                {
+                  "type": "WIDES",
+                  "value": 4
+                },
+                {
+                  "type": "RUNS",
+                  "value": 32
+                },
+                {
+                  "type": "ECONOMY",
+                  "value": 4
+                },
+                {
+                  "type": "NO_BALLS",
+                  "value": 1
+                },
+                {
+                  "type": "OVERS",
+                  "value": 8
+                },
+                {
+                  "type": "WICKETS",
+                  "value": 3
+                },
+                {
+                  "type": "HAT_TRICKS",
+                  "value": 0
+                },
+                {
+                  "type": "MAIDENS",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "id": "f5be3308-f20c-40c9-80b8-cd96b96e5da6",
+              "displayOrder": 1,
+              "status": null,
+              "statistics": [
+                {
+                  "type": "ECONOMY",
+                  "value": 3
+                },
+                {
+                  "type": "OVERS",
+                  "value": 6
+                },
+                {
+                  "type": "HAT_TRICKS",
+                  "value": 0
+                },
+                {
+                  "type": "MAIDENS",
+                  "value": 0
+                },
+                {
+                  "type": "RUNS",
+                  "value": 18
+                },
+                {
+                  "type": "NO_BALLS",
+                  "value": 1
+                },
+                {
+                  "type": "WIDES",
+                  "value": 6
+                },
+                {
+                  "type": "WICKETS",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "id": "5739ec5e-8f9d-4acd-8c7a-739abde34889",
+              "displayOrder": 5,
+              "status": null,
+              "statistics": [
+                {
+                  "type": "RUNS",
+                  "value": 21
+                },
+                {
+                  "type": "NO_BALLS",
+                  "value": 0
+                },
+                {
+                  "type": "WICKETS",
+                  "value": 2
+                },
+                {
+                  "type": "MAIDENS",
+                  "value": 0
+                },
+                {
+                  "type": "OVERS",
+                  "value": 5.3
+                },
+                {
+                  "type": "ECONOMY",
+                  "value": 3.81
+                },
+                {
+                  "type": "WIDES",
+                  "value": 0
+                },
+                {
+                  "type": "HAT_TRICKS",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "id": "af3e6313-29ba-40fa-a46d-1d0292374fad",
+              "displayOrder": 4,
+              "status": null,
+              "statistics": [
+                {
+                  "type": "CATCHES_AS_WICKET_KEEPER",
+                  "value": 0
+                },
+                {
+                  "type": "RUNS",
+                  "value": 35
+                },
+                {
+                  "type": "WIDES",
+                  "value": 0
+                },
+                {
+                  "type": "ECONOMY",
+                  "value": 4.37
+                },
+                {
+                  "type": "TOTAL_CATCHES",
+                  "value": 0
+                },
+                {
+                  "type": "STUMPINGS",
+                  "value": 0
+                },
+                {
+                  "type": "MAIDENS",
+                  "value": 0
+                },
+                {
+                  "type": "RUN_OUTS_UNASSISTED",
+                  "value": 1
+                },
+                {
+                  "type": "TOTAL_RUN_OUTS",
+                  "value": 1
+                },
+                {
+                  "type": "WICKETS",
+                  "value": 0
+                },
+                {
+                  "type": "NO_BALLS",
+                  "value": 0
+                },
+                {
+                  "type": "RUN_OUTS_ASSISTED",
+                  "value": 0
+                },
+                {
+                  "type": "OVERS",
+                  "value": 8
+                },
+                {
+                  "type": "CATCHES_AS_FIELDER",
+                  "value": 0
+                },
+                {
+                  "type": "HAT_TRICKS",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "id": "185ab853-8710-40e0-b24d-163a67346598",
+              "displayOrder": 0,
+              "status": null,
+              "statistics": [
+                {
+                  "type": "CATCHES_AS_FIELDER",
+                  "value": 0
+                },
+                {
+                  "type": "CATCHES_AS_WICKET_KEEPER",
+                  "value": 1
+                },
+                {
+                  "type": "TOTAL_CATCHES",
+                  "value": 1
+                },
+                {
+                  "type": "STUMPINGS",
+                  "value": 0
+                },
+                {
+                  "type": "TOTAL_RUN_OUTS",
+                  "value": 0
+                },
+                {
+                  "type": "RUN_OUTS_UNASSISTED",
+                  "value": 0
+                },
+                {
+                  "type": "RUN_OUTS_ASSISTED",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "id": "c163f1f2-725d-449e-9557-182cf732e7e3",
+              "displayOrder": 2,
+              "status": null,
+              "statistics": [
+                {
+                  "type": "ECONOMY",
+                  "value": 4.4
+                },
+                {
+                  "type": "HAT_TRICKS",
+                  "value": 0
+                },
+                {
+                  "type": "MAIDENS",
+                  "value": 0
+                },
+                {
+                  "type": "WICKETS",
+                  "value": 0
+                },
+                {
+                  "type": "OVERS",
+                  "value": 5
+                },
+                {
+                  "type": "WIDES",
+                  "value": 0
+                },
+                {
+                  "type": "NO_BALLS",
+                  "value": 0
+                },
+                {
+                  "type": "RUNS",
+                  "value": 22
+                }
+              ]
+            },
+            {
+              "id": "f4ca4615-7bde-416d-ad81-c5bc99c4f270",
+              "displayOrder": 6,
+              "status": null,
+              "statistics": [
+                {
+                  "type": "WICKETS",
+                  "value": 2
+                },
+                {
+                  "type": "RUNS",
+                  "value": 22
+                },
+                {
+                  "type": "WIDES",
+                  "value": 0
+                },
+                {
+                  "type": "HAT_TRICKS",
+                  "value": 0
+                },
+                {
+                  "type": "MAIDENS",
+                  "value": 0
+                },
+                {
+                  "type": "NO_BALLS",
+                  "value": 0
+                },
+                {
+                  "type": "ECONOMY",
+                  "value": 7.33
+                },
+                {
+                  "type": "OVERS",
+                  "value": 3
+                }
+              ]
+            }
+          ],
+          "fallOfWickets": null
+        },
+        {
+          "id": "17606286-9310-4be3-815c-49500d8ada4d",
+          "discipline": "BATTING",
+          "status": "ALL_OUT",
+          "statistics": [
+            {
+              "type": "EXTRA_LEG_BYES",
+              "value": 0
+            },
+            {
+              "type": "EXTRA_NO_BALLS",
+              "value": 2
+            },
+            {
+              "type": "EXTRA_WIDES",
+              "value": 10
+            },
+            {
+              "type": "TOTAL_EXTRAS",
+              "value": 12
+            },
+            {
+              "type": "EXTRA_PENALTY_RUNS",
+              "value": 0
+            },
+            {
+              "type": "EXTRA_BYES",
+              "value": 0
+            },
+            {
+              "type": "TOTALS",
+              "value": 150
+            },
+            {
+              "type": "TOTAL_SCORE",
+              "value": 150
+            },
+            {
+              "type": "TOTAL_OVERS",
+              "value": 35.3
+            },
+            {
+              "type": "TOTAL_OUTS",
+              "value": 10
+            },
+            {
+              "type": "OVER_LIMIT",
+              "value": 40
+            },
+            {
+              "type": "RUN_RATE",
+              "value": 4.23
+            }
+          ],
+          "appearances": [
+            {
+              "id": "57a7385f-5624-4ed8-803e-45f80bcfdf10",
+              "displayOrder": 1,
+              "status": "NOT_OUT",
+              "statistics": [
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 45.23
+                },
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 19
+                },
+                {
+                  "type": "FOURS",
+                  "value": 1
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 42
+                },
+                {
+                  "type": "SIXES",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "id": "bd472946-1862-4f2f-ba86-9799d58ede2e",
+              "displayOrder": 5,
+              "status": "OUT",
+              "statistics": [
+                {
+                  "type": "FOURS",
+                  "value": 0
+                },
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 75
+                },
+                {
+                  "type": "SIXES",
+                  "value": 0
+                },
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 3
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 4
+                }
+              ]
+            },
+            {
+              "id": "2d4eb594-371d-4677-a2ab-6a75fcc76d19",
+              "displayOrder": 12,
+              "status": "DID_NOT_BAT",
+              "statistics": []
+            },
+            {
+              "id": "e35615de-ca80-47ac-9cc6-8b2cb2e6ec8f",
+              "displayOrder": 4,
+              "status": "OUT",
+              "statistics": [
+                {
+                  "type": "SIXES",
+                  "value": 4
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 49
+                },
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 44
+                },
+                {
+                  "type": "FOURS",
+                  "value": 1
+                },
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 89.79
+                }
+              ]
+            },
+            {
+              "id": "b8c5b51a-e094-4b38-b3eb-107d9c54b234",
+              "displayOrder": 3,
+              "status": "OUT",
+              "statistics": [
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 18
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 31
+                },
+                {
+                  "type": "SIXES",
+                  "value": 0
+                },
+                {
+                  "type": "FOURS",
+                  "value": 0
+                },
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 58.06
+                }
+              ]
+            },
+            {
+              "id": "888e12fa-1187-4d23-9a1d-f5d41556bc2b",
+              "displayOrder": 6,
+              "status": "OUT",
+              "statistics": [
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 0
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 6
+                },
+                {
+                  "type": "SIXES",
+                  "value": 0
+                },
+                {
+                  "type": "FOURS",
+                  "value": 0
+                },
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "id": "f47db154-ab88-4bcf-b1e0-c4b3f2178f16",
+              "displayOrder": 2,
+              "status": "OUT",
+              "statistics": [
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 42.1
+                },
+                {
+                  "type": "FOURS",
+                  "value": 1
+                },
+                {
+                  "type": "SIXES",
+                  "value": 0
+                },
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 8
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 19
+                }
+              ]
+            },
+            {
+              "id": "77f37bbe-9d1d-4450-a378-862435446f1f",
+              "displayOrder": 9,
+              "status": "OUT",
+              "statistics": [
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 44.44
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 18
+                },
+                {
+                  "type": "FOURS",
+                  "value": 0
+                },
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 8
+                },
+                {
+                  "type": "SIXES",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "id": "5fdbd1a8-616a-4890-af22-cc9a5a562ace",
+              "displayOrder": 7,
+              "status": "OUT",
+              "statistics": [
+                {
+                  "type": "SIXES",
+                  "value": 0
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 3
+                },
+                {
+                  "type": "FOURS",
+                  "value": 0
+                },
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 0
+                },
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "id": "04e7620a-f73e-4ba6-ac71-17baec2a1005",
+              "displayOrder": 10,
+              "status": "OUT",
+              "statistics": [
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 0
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 2
+                },
+                {
+                  "type": "FOURS",
+                  "value": 0
+                },
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 0
+                },
+                {
+                  "type": "SIXES",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "id": "62b6cece-aecc-4379-b3fa-31810a905ecb",
+              "displayOrder": 11,
+              "status": "OUT",
+              "statistics": [
+                {
+                  "type": "SIXES",
+                  "value": 0
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 4
+                },
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 75
+                },
+                {
+                  "type": "FOURS",
+                  "value": 0
+                },
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "id": "6424d20d-19be-4344-8134-6911b1dbd809",
+              "displayOrder": 8,
+              "status": "OUT",
+              "statistics": [
+                {
+                  "type": "SIXES",
+                  "value": 1
+                },
+                {
+                  "type": "TOTAL_RUNS",
+                  "value": 35
+                },
+                {
+                  "type": "FOURS",
+                  "value": 2
+                },
+                {
+                  "type": "STRIKE_RATE",
+                  "value": 74.46
+                },
+                {
+                  "type": "BALLS_FACED",
+                  "value": 47
+                }
+              ]
+            }
+          ],
+          "fallOfWickets": [
+            {
+              "sequenceNo": 1,
+              "appearanceId": "f47db154-ab88-4bcf-b1e0-c4b3f2178f16",
+              "runs": 19,
+              "over": 4.2,
+              "batterScore": 8
+            },
+            {
+              "sequenceNo": 2,
+              "appearanceId": "b8c5b51a-e094-4b38-b3eb-107d9c54b234",
+              "runs": 55,
+              "over": 14.5,
+              "batterScore": 18
+            },
+            {
+              "sequenceNo": 3,
+              "appearanceId": "bd472946-1862-4f2f-ba86-9799d58ede2e",
+              "runs": 60,
+              "over": 16.4,
+              "batterScore": 3
+            },
+            {
+              "sequenceNo": 4,
+              "appearanceId": "888e12fa-1187-4d23-9a1d-f5d41556bc2b",
+              "runs": 74,
+              "over": 18.2,
+              "batterScore": 0
+            },
+            {
+              "sequenceNo": 5,
+              "appearanceId": "5fdbd1a8-616a-4890-af22-cc9a5a562ace",
+              "runs": 75,
+              "over": 18.4,
+              "batterScore": 0
+            },
+            {
+              "sequenceNo": 6,
+              "appearanceId": "e35615de-ca80-47ac-9cc6-8b2cb2e6ec8f",
+              "runs": 130,
+              "over": 29.1,
+              "batterScore": 44
+            },
+            {
+              "sequenceNo": 7,
+              "appearanceId": "6424d20d-19be-4344-8134-6911b1dbd809",
+              "runs": 146,
+              "over": 34.1,
+              "batterScore": 35
+            },
+            {
+              "sequenceNo": 8,
+              "appearanceId": "04e7620a-f73e-4ba6-ac71-17baec2a1005",
+              "runs": 146,
+              "over": 34.3,
+              "batterScore": 0
+            },
+            {
+              "sequenceNo": 9,
+              "appearanceId": "62b6cece-aecc-4379-b3fa-31810a905ecb",
+              "runs": 149,
+              "over": 35.1,
+              "batterScore": 3
+            },
+            {
+              "sequenceNo": 10,
+              "appearanceId": "77f37bbe-9d1d-4450-a378-862435446f1f",
+              "runs": 150,
+              "over": 35.3,
+              "batterScore": 8
+            }
+          ],
+          "partnerships": [
+            {
+              "batters": [
+                {
+                  "appearanceId": "57a7385f-5624-4ed8-803e-45f80bcfdf10",
+                  "runs": 7,
+                  "ballsFaced": 11
+                },
+                {
+                  "appearanceId": "f47db154-ab88-4bcf-b1e0-c4b3f2178f16",
+                  "runs": 8,
+                  "ballsFaced": 19
+                }
+              ],
+              "wicketNumber": 1,
+              "runs": 19,
+              "ballsFaced": 30,
+              "extras": 4,
+              "endReason": "DISMISSAL",
+              "departedAppearanceId": "f47db154-ab88-4bcf-b1e0-c4b3f2178f16"
+            },
+            {
+              "batters": [
+                {
+                  "appearanceId": "57a7385f-5624-4ed8-803e-45f80bcfdf10",
+                  "runs": 11,
+                  "ballsFaced": 30
+                },
+                {
+                  "appearanceId": "b8c5b51a-e094-4b38-b3eb-107d9c54b234",
+                  "runs": 18,
+                  "ballsFaced": 31
+                }
+              ],
+              "wicketNumber": 2,
+              "runs": 32,
+              "ballsFaced": 61,
+              "extras": 3,
+              "endReason": "RETIRED_NOT_OUT",
+              "departedAppearanceId": "57a7385f-5624-4ed8-803e-45f80bcfdf10"
+            },
+            {
+              "batters": [
+                {
+                  "appearanceId": "b8c5b51a-e094-4b38-b3eb-107d9c54b234",
+                  "runs": 0,
+                  "ballsFaced": 0
+                },
+                {
+                  "appearanceId": "e35615de-ca80-47ac-9cc6-8b2cb2e6ec8f",
+                  "runs": 4,
+                  "ballsFaced": 5
+                }
+              ],
+              "wicketNumber": 2,
+              "runs": 4,
+              "ballsFaced": 5,
+              "extras": 0,
+              "endReason": "DISMISSAL",
+              "departedAppearanceId": "b8c5b51a-e094-4b38-b3eb-107d9c54b234"
+            },
+            {
+              "batters": [
+                {
+                  "appearanceId": "e35615de-ca80-47ac-9cc6-8b2cb2e6ec8f",
+                  "runs": 2,
+                  "ballsFaced": 7
+                },
+                {
+                  "appearanceId": "bd472946-1862-4f2f-ba86-9799d58ede2e",
+                  "runs": 3,
+                  "ballsFaced": 4
+                }
+              ],
+              "wicketNumber": 3,
+              "runs": 5,
+              "ballsFaced": 11,
+              "extras": 0,
+              "endReason": "DISMISSAL",
+              "departedAppearanceId": "bd472946-1862-4f2f-ba86-9799d58ede2e"
+            },
+            {
+              "batters": [
+                {
+                  "appearanceId": "e35615de-ca80-47ac-9cc6-8b2cb2e6ec8f",
+                  "runs": 12,
+                  "ballsFaced": 6
+                },
+                {
+                  "appearanceId": "888e12fa-1187-4d23-9a1d-f5d41556bc2b",
+                  "runs": 0,
+                  "ballsFaced": 6
+                }
+              ],
+              "wicketNumber": 4,
+              "runs": 14,
+              "ballsFaced": 12,
+              "extras": 2,
+              "endReason": "DISMISSAL",
+              "departedAppearanceId": "888e12fa-1187-4d23-9a1d-f5d41556bc2b"
+            },
+            {
+              "batters": [
+                {
+                  "appearanceId": "e35615de-ca80-47ac-9cc6-8b2cb2e6ec8f",
+                  "runs": 0,
+                  "ballsFaced": 0
+                },
+                {
+                  "appearanceId": "5fdbd1a8-616a-4890-af22-cc9a5a562ace",
+                  "runs": 0,
+                  "ballsFaced": 3
+                }
+              ],
+              "wicketNumber": 5,
+              "runs": 1,
+              "ballsFaced": 3,
+              "extras": 1,
+              "endReason": "DISMISSAL",
+              "departedAppearanceId": "5fdbd1a8-616a-4890-af22-cc9a5a562ace"
+            },
+            {
+              "batters": [
+                {
+                  "appearanceId": "e35615de-ca80-47ac-9cc6-8b2cb2e6ec8f",
+                  "runs": 26,
+                  "ballsFaced": 31
+                },
+                {
+                  "appearanceId": "6424d20d-19be-4344-8134-6911b1dbd809",
+                  "runs": 27,
+                  "ballsFaced": 34
+                }
+              ],
+              "wicketNumber": 6,
+              "runs": 55,
+              "ballsFaced": 65,
+              "extras": 2,
+              "endReason": "DISMISSAL",
+              "departedAppearanceId": "e35615de-ca80-47ac-9cc6-8b2cb2e6ec8f"
+            },
+            {
+              "batters": [
+                {
+                  "appearanceId": "6424d20d-19be-4344-8134-6911b1dbd809",
+                  "runs": 8,
+                  "ballsFaced": 13
+                },
+                {
+                  "appearanceId": "77f37bbe-9d1d-4450-a378-862435446f1f",
+                  "runs": 8,
+                  "ballsFaced": 17
+                }
+              ],
+              "wicketNumber": 7,
+              "runs": 16,
+              "ballsFaced": 30,
+              "extras": 0,
+              "endReason": "DISMISSAL",
+              "departedAppearanceId": "6424d20d-19be-4344-8134-6911b1dbd809"
+            },
+            {
+              "batters": [
+                {
+                  "appearanceId": "77f37bbe-9d1d-4450-a378-862435446f1f",
+                  "runs": 0,
+                  "ballsFaced": 0
+                },
+                {
+                  "appearanceId": "04e7620a-f73e-4ba6-ac71-17baec2a1005",
+                  "runs": 0,
+                  "ballsFaced": 2
+                }
+              ],
+              "wicketNumber": 8,
+              "runs": 0,
+              "ballsFaced": 2,
+              "extras": 0,
+              "endReason": "DISMISSAL",
+              "departedAppearanceId": "04e7620a-f73e-4ba6-ac71-17baec2a1005"
+            },
+            {
+              "batters": [
+                {
+                  "appearanceId": "77f37bbe-9d1d-4450-a378-862435446f1f",
+                  "runs": 0,
+                  "ballsFaced": 0
+                },
+                {
+                  "appearanceId": "62b6cece-aecc-4379-b3fa-31810a905ecb",
+                  "runs": 3,
+                  "ballsFaced": 4
+                }
+              ],
+              "wicketNumber": 9,
+              "runs": 3,
+              "ballsFaced": 4,
+              "extras": 0,
+              "endReason": "DISMISSAL",
+              "departedAppearanceId": "62b6cece-aecc-4379-b3fa-31810a905ecb"
+            },
+            {
+              "batters": [
+                {
+                  "appearanceId": "57a7385f-5624-4ed8-803e-45f80bcfdf10",
+                  "runs": 1,
+                  "ballsFaced": 1
+                },
+                {
+                  "appearanceId": "77f37bbe-9d1d-4450-a378-862435446f1f",
+                  "runs": 0,
+                  "ballsFaced": 1
+                }
+              ],
+              "wicketNumber": 10,
+              "runs": 1,
+              "ballsFaced": 2,
+              "extras": 0,
+              "endReason": "DISMISSAL",
+              "departedAppearanceId": "77f37bbe-9d1d-4450-a378-862435446f1f"
+            }
+          ]
+        }
+      ],
+      "sharedStatistics": [
+        {
+          "type": "CAUGHT",
+          "appearances": [
+            {
+              "id": "bd472946-1862-4f2f-ba86-9799d58ede2e",
+              "role": "BATTING"
+            },
+            {
+              "id": "02aab79d-7011-4712-af9d-4b4489bb398e",
+              "role": "BOWLING"
+            }
+          ]
+        },
+        {
+          "type": "CAUGHT",
+          "appearances": [
+            {
+              "id": "f5be3308-f20c-40c9-80b8-cd96b96e5da6",
+              "role": "BOWLING"
+            },
+            {
+              "id": "185ab853-8710-40e0-b24d-163a67346598",
+              "role": "FIELDING"
+            },
+            {
+              "id": "f47db154-ab88-4bcf-b1e0-c4b3f2178f16",
+              "role": "BATTING"
+            }
+          ]
+        },
+        {
+          "type": "CAUGHT",
+          "appearances": [
+            {
+              "id": "f4ca4615-7bde-416d-ad81-c5bc99c4f270",
+              "role": "BOWLING"
+            },
+            {
+              "id": "6424d20d-19be-4344-8134-6911b1dbd809",
+              "role": "BATTING"
+            }
+          ]
+        },
+        {
+          "type": "CAUGHT",
+          "appearances": [
+            {
+              "id": "5739ec5e-8f9d-4acd-8c7a-739abde34889",
+              "role": "BOWLING"
+            },
+            {
+              "id": "77f37bbe-9d1d-4450-a378-862435446f1f",
+              "role": "BATTING"
+            }
+          ]
+        },
+        {
+          "type": "RUN_OUT",
+          "appearances": [
+            {
+              "id": "af3e6313-29ba-40fa-a46d-1d0292374fad",
+              "role": "FIELDING"
+            },
+            {
+              "id": "b8c5b51a-e094-4b38-b3eb-107d9c54b234",
+              "role": "BATTING"
+            }
+          ]
+        },
+        {
+          "type": "BOWLED",
+          "appearances": [
+            {
+              "id": "f5be3308-f20c-40c9-80b8-cd96b96e5da6",
+              "role": "BOWLING"
+            },
+            {
+              "id": "e35615de-ca80-47ac-9cc6-8b2cb2e6ec8f",
+              "role": "BATTING"
+            }
+          ]
+        },
+        {
+          "type": "CAUGHT",
+          "appearances": [
+            {
+              "id": "04e7620a-f73e-4ba6-ac71-17baec2a1005",
+              "role": "BATTING"
+            },
+            {
+              "id": "f4ca4615-7bde-416d-ad81-c5bc99c4f270",
+              "role": "BOWLING"
+            }
+          ]
+        },
+        {
+          "type": "BOWLED",
+          "appearances": [
+            {
+              "id": "62b6cece-aecc-4379-b3fa-31810a905ecb",
+              "role": "BATTING"
+            },
+            {
+              "id": "5739ec5e-8f9d-4acd-8c7a-739abde34889",
+              "role": "BOWLING"
+            }
+          ]
+        },
+        {
+          "type": "BOWLED",
+          "appearances": [
+            {
+              "id": "888e12fa-1187-4d23-9a1d-f5d41556bc2b",
+              "role": "BATTING"
+            },
+            {
+              "id": "02aab79d-7011-4712-af9d-4b4489bb398e",
+              "role": "BOWLING"
+            }
+          ]
+        },
+        {
+          "type": "LEG_BEFORE_WICKET",
+          "appearances": [
+            {
+              "id": "02aab79d-7011-4712-af9d-4b4489bb398e",
+              "role": "BOWLING"
+            },
+            {
+              "id": "5fdbd1a8-616a-4890-af22-cc9a5a562ace",
+              "role": "BATTING"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "playingSurfaces": [
+    {
+      "id": "ea0da727-1007-4a93-b93a-49ccdc3d92bb",
+      "name": "Oval 1",
+      "abbreviatedName": "OvKB7",
+      "longitude": "145.248581171035",
+      "latitude": "-37.8650204077473",
+      "venue": {
+        "id": "f0d8f72d-f3fd-44de-8364-0599c7ee55d3",
+        "name": "Lewis Park Reserve",
+        "timezone": "Australia/Melbourne"
+      }
+    }
+  ],
+  "_syncedAt": "2026-12-12T10:03:25.829Z",
+  "_updatedAt": "2026-12-12T07:38:46.000Z"
+}

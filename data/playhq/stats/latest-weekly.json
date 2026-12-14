@@ -1,6 +1,6 @@
 {
   "week": "2026-W50",
-  "generatedAt": "2026-12-13T07:54:52.104Z",
+  "generatedAt": "2026-12-14T08:32:47.761Z",
   "topBatter": {
     "playerId": "tharindu-demika",
     "displayName": "Tharindu Demika",
@@ -341,6 +341,286 @@
         "fours": 2,
         "sixes": 0,
         "strikeRate": 85.71,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": {
+        "catches": 1,
+        "stumpings": 0,
+        "runOuts": 0
+      }
+    },
+    {
+      "playerId": "mahesh-fernando",
+      "displayName": "Mahesh Fernando",
+      "identifiable": true,
+      "teamSlug": "grade-4",
+      "gameId": "b6027aa5-7789-4cd3-b7bb-69bcff57db7a",
+      "round": "Round 7",
+      "date": "2026-12-13T02:00:00.000Z",
+      "opponent": "Melbourne Knights Grade 4",
+      "batting": {
+        "runs": 0,
+        "balls": 4,
+        "fours": 0,
+        "sixes": 0,
+        "strikeRate": 0,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 8,
+        "balls": 48,
+        "maidens": 0,
+        "runs": 38,
+        "wickets": 2,
+        "economy": 4.75
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "harith-perera",
+      "displayName": "Harith Perera",
+      "identifiable": true,
+      "teamSlug": "grade-4",
+      "gameId": "b6027aa5-7789-4cd3-b7bb-69bcff57db7a",
+      "round": "Round 7",
+      "date": "2026-12-13T02:00:00.000Z",
+      "opponent": "Melbourne Knights Grade 4",
+      "batting": {
+        "runs": 44,
+        "balls": 86,
+        "fours": 4,
+        "sixes": 0,
+        "strikeRate": 51.16,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 8,
+        "balls": 48,
+        "maidens": 0,
+        "runs": 43,
+        "wickets": 0,
+        "economy": 5.38
+      },
+      "fielding": {
+        "catches": 1,
+        "stumpings": 0,
+        "runOuts": 0
+      }
+    },
+    {
+      "playerId": "charith-elvatigala",
+      "displayName": "Charith Elvatigala",
+      "identifiable": true,
+      "teamSlug": "grade-4",
+      "gameId": "b6027aa5-7789-4cd3-b7bb-69bcff57db7a",
+      "round": "Round 7",
+      "date": "2026-12-13T02:00:00.000Z",
+      "opponent": "Melbourne Knights Grade 4",
+      "batting": {
+        "runs": 2,
+        "balls": 7,
+        "fours": 0,
+        "sixes": 0,
+        "strikeRate": 28.57,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 3,
+        "balls": 18,
+        "maidens": 0,
+        "runs": 26,
+        "wickets": 0,
+        "economy": 8.67
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "dilan-samarakoon",
+      "displayName": "Dilan Samarakoon",
+      "identifiable": true,
+      "teamSlug": "grade-4",
+      "gameId": "b6027aa5-7789-4cd3-b7bb-69bcff57db7a",
+      "round": "Round 7",
+      "date": "2026-12-13T02:00:00.000Z",
+      "opponent": "Melbourne Knights Grade 4",
+      "batting": {
+        "runs": 10,
+        "balls": 8,
+        "fours": 2,
+        "sixes": 0,
+        "strikeRate": 125,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 7,
+        "balls": 42,
+        "maidens": 0,
+        "runs": 32,
+        "wickets": 0,
+        "economy": 4.57
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "indika-karunathilaka",
+      "displayName": "Indika Karunathilaka",
+      "identifiable": true,
+      "teamSlug": "grade-4",
+      "gameId": "b6027aa5-7789-4cd3-b7bb-69bcff57db7a",
+      "round": "Round 7",
+      "date": "2026-12-13T02:00:00.000Z",
+      "opponent": "Melbourne Knights Grade 4",
+      "batting": {
+        "runs": 12,
+        "balls": 23,
+        "fours": 0,
+        "sixes": 0,
+        "strikeRate": 52.17,
+        "notOut": true,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 4,
+        "balls": 24,
+        "maidens": 0,
+        "runs": 34,
+        "wickets": 0,
+        "economy": 8.5
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "aruna-perera",
+      "displayName": "Aruna Perera",
+      "identifiable": true,
+      "teamSlug": "grade-4",
+      "gameId": "b6027aa5-7789-4cd3-b7bb-69bcff57db7a",
+      "round": "Round 7",
+      "date": "2026-12-13T02:00:00.000Z",
+      "opponent": "Melbourne Knights Grade 4",
+      "batting": {
+        "runs": 39,
+        "balls": 31,
+        "fours": 6,
+        "sixes": 0,
+        "strikeRate": 125.81,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": null
+    },
+    {
+      "playerId": "kalindu-kumarasinghe",
+      "displayName": "Kalindu Kumarasinghe",
+      "identifiable": true,
+      "teamSlug": "grade-4",
+      "gameId": "b6027aa5-7789-4cd3-b7bb-69bcff57db7a",
+      "round": "Round 7",
+      "date": "2026-12-13T02:00:00.000Z",
+      "opponent": "Melbourne Knights Grade 4",
+      "batting": null,
+      "bowling": {
+        "overs": 8,
+        "balls": 48,
+        "maidens": 0,
+        "runs": 32,
+        "wickets": 3,
+        "economy": 4
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "sanjeewa-jayawardane",
+      "displayName": "Sanjeewa Jayawardane",
+      "identifiable": true,
+      "teamSlug": "grade-4",
+      "gameId": "b6027aa5-7789-4cd3-b7bb-69bcff57db7a",
+      "round": "Round 7",
+      "date": "2026-12-13T02:00:00.000Z",
+      "opponent": "Melbourne Knights Grade 4",
+      "batting": {
+        "runs": 0,
+        "balls": 7,
+        "fours": 0,
+        "sixes": 0,
+        "strikeRate": 0,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": null
+    },
+    {
+      "playerId": "shehan-galagedara",
+      "displayName": "Shehan Galagedara",
+      "identifiable": true,
+      "teamSlug": "grade-4",
+      "gameId": "b6027aa5-7789-4cd3-b7bb-69bcff57db7a",
+      "round": "Round 7",
+      "date": "2026-12-13T02:00:00.000Z",
+      "opponent": "Melbourne Knights Grade 4",
+      "batting": {
+        "runs": 29,
+        "balls": 25,
+        "fours": 5,
+        "sixes": 0,
+        "strikeRate": 116,
+        "notOut": true,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 0.1,
+        "balls": 1,
+        "maidens": 0,
+        "runs": 4,
+        "wickets": 0,
+        "economy": 24
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "wathsara-daluwatta",
+      "displayName": "Wathsara Daluwatta",
+      "identifiable": true,
+      "teamSlug": "grade-4",
+      "gameId": "b6027aa5-7789-4cd3-b7bb-69bcff57db7a",
+      "round": "Round 7",
+      "date": "2026-12-13T02:00:00.000Z",
+      "opponent": "Melbourne Knights Grade 4",
+      "batting": {
+        "runs": 33,
+        "balls": 38,
+        "fours": 5,
+        "sixes": 0,
+        "strikeRate": 86.84,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": null
+    },
+    {
+      "playerId": "amila-jayanuwan",
+      "displayName": "Amila Jayanuwan",
+      "identifiable": true,
+      "teamSlug": "grade-4",
+      "gameId": "b6027aa5-7789-4cd3-b7bb-69bcff57db7a",
+      "round": "Round 7",
+      "date": "2026-12-13T02:00:00.000Z",
+      "opponent": "Melbourne Knights Grade 4",
+      "batting": {
+        "runs": 14,
+        "balls": 11,
+        "fours": 3,
+        "sixes": 0,
+        "strikeRate": 127.27,
         "notOut": false,
         "didNotBat": false
       },

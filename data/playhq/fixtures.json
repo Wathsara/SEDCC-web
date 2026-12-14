@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-13T07:54:51.842Z",
+  "syncedAt": "2026-12-14T08:32:47.515Z",
   "season": "2026-27",
   "teams": [
     {
@@ -868,7 +868,7 @@
         },
         {
           "id": "b6027aa5-7789-4cd3-b7bb-69bcff57db7a",
-          "status": null,
+          "status": "FINAL",
           "type": null,
           "round": "Round 7",
           "roundShort": "R7",
@@ -878,13 +878,13 @@
           ],
           "isHome": true,
           "opponent": "Melbourne Knights Grade 4",
-          "outcome": null,
+          "outcome": "LOST",
           "venue": "Singleton Recreation Reserve",
           "ground": "Singleton Reserve",
           "suburb": "ENDEAVOUR HILLS",
           "mapQuery": "Singleton%20Recreation%20Reserve%2C%20ENDEAVOUR%20HILLS%2C%20VIC",
-          "ourScore": null,
-          "theirScore": null
+          "ourScore": "8/207 (40 ov)",
+          "theirScore": "6/210 (38.1 ov)"
         },
         {
           "id": "eb1ac8d2-0df9-4be7-8f7e-20727c7cd795",

@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-17T00:50:03.913Z",
+  "syncedAt": "2026-12-17T22:42:53.460Z",
   "season": "2026-27",
   "grades": [
     {
@@ -833,27 +833,6 @@
             },
             {
               "team": {
-                "id": "3cd5aa0c-c20b-4452-b2e6-798c5cfebb48",
-                "name": "Melbourne Crickeroos Grade 4"
-              },
-              "values": [
-                7,
-                24,
-                1.404,
-                0.848,
-                4,
-                2,
-                0,
-                0,
-                0,
-                0,
-                1,
-                0
-              ],
-              "conferenceId": null
-            },
-            {
-              "team": {
                 "id": "a3917ae2-b674-4929-b7e6-5f96213faa5b",
                 "name": "Melbourne Titans - 4"
               },
@@ -870,6 +849,27 @@
                 0,
                 0,
                 0
+              ],
+              "conferenceId": null
+            },
+            {
+              "team": {
+                "id": "3cd5aa0c-c20b-4452-b2e6-798c5cfebb48",
+                "name": "Melbourne Crickeroos Grade 4"
+              },
+              "values": [
+                7,
+                23,
+                1.404,
+                0.848,
+                4,
+                2,
+                0,
+                0,
+                0,
+                0,
+                1,
+                -1
               ],
               "conferenceId": null
             },
@@ -922,7 +922,7 @@
               },
               "values": [
                 7,
-                12,
+                11,
                 1,
                 0.427,
                 2,
@@ -932,7 +932,7 @@
                 0,
                 0,
                 1,
-                0
+                -1
               ],
               "conferenceId": null
             },
@@ -943,7 +943,7 @@
               },
               "values": [
                 7,
-                6,
+                0,
                 0.704,
                 -1.116,
                 1,
@@ -953,7 +953,7 @@
                 0,
                 0,
                 1,
-                0
+                -6
               ],
               "conferenceId": null
             }

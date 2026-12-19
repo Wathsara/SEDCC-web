@@ -1,0 +1,635 @@
+{
+  "week": "2026-W51",
+  "generatedAt": "2026-12-19T21:57:58.395Z",
+  "topBatter": {
+    "playerId": "thaushka-herath",
+    "displayName": "Thaushka Herath",
+    "identifiable": true,
+    "teamSlug": "loc-2",
+    "gameId": "0d00ebc0-94a1-4d11-97bb-8e668eec329f",
+    "round": "Round 10",
+    "date": "2026-12-19T01:30:00.000Z",
+    "opponent": "St. Pauls Oakleigh 3rd XI",
+    "batting": {
+      "runs": 64,
+      "balls": 63,
+      "fours": 8,
+      "sixes": 2,
+      "strikeRate": 101.59,
+      "notOut": false,
+      "didNotBat": false
+    },
+    "bowling": {
+      "overs": 5,
+      "balls": 30,
+      "maidens": 0,
+      "runs": 29,
+      "wickets": 0,
+      "economy": 5.8
+    },
+    "fielding": null
+  },
+  "topBowler": {
+    "playerId": null,
+    "displayName": "Everad Seller",
+    "identifiable": true,
+    "teamSlug": "loc-1",
+    "gameId": "e55ba899-b58f-4a19-8b9b-eff8dcbcae88",
+    "round": "Round 10",
+    "date": "2026-12-19T01:30:00.000Z",
+    "opponent": "Monash University 1st XI",
+    "batting": {
+      "runs": 28,
+      "balls": 25,
+      "fours": 4,
+      "sixes": 0,
+      "strikeRate": 112,
+      "notOut": false,
+      "didNotBat": false
+    },
+    "bowling": {
+      "overs": 8,
+      "balls": 48,
+      "maidens": 0,
+      "runs": 37,
+      "wickets": 3,
+      "economy": 4.63
+    },
+    "fielding": null
+  },
+  "performances": [
+    {
+      "playerId": null,
+      "displayName": "Shenal Fernandez",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "0d00ebc0-94a1-4d11-97bb-8e668eec329f",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "St. Pauls Oakleigh 3rd XI",
+      "batting": {
+        "runs": 4,
+        "balls": 18,
+        "fours": 0,
+        "sixes": 0,
+        "strikeRate": 22.22,
+        "notOut": true,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": null
+    },
+    {
+      "playerId": "harith-perera",
+      "displayName": "Harith Perera",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "0d00ebc0-94a1-4d11-97bb-8e668eec329f",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "St. Pauls Oakleigh 3rd XI",
+      "batting": null,
+      "bowling": {
+        "overs": 7,
+        "balls": 42,
+        "maidens": 2,
+        "runs": 25,
+        "wickets": 0,
+        "economy": 3.57
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "pavan-ariyadasa",
+      "displayName": "Pavan Ariyadasa",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "0d00ebc0-94a1-4d11-97bb-8e668eec329f",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "St. Pauls Oakleigh 3rd XI",
+      "batting": null,
+      "bowling": {
+        "overs": 5,
+        "balls": 30,
+        "maidens": 0,
+        "runs": 31,
+        "wickets": 1,
+        "economy": 6.2
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "malith-kanahara",
+      "displayName": "Malith Kanahara",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "0d00ebc0-94a1-4d11-97bb-8e668eec329f",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "St. Pauls Oakleigh 3rd XI",
+      "batting": {
+        "runs": 8,
+        "balls": 28,
+        "fours": 1,
+        "sixes": 0,
+        "strikeRate": 28.57,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 3.4,
+        "balls": 22,
+        "maidens": 0,
+        "runs": 24,
+        "wickets": 0,
+        "economy": 6.55
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "nisitha-ginigalgodage",
+      "displayName": "Nisitha Ginigalgodage",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "0d00ebc0-94a1-4d11-97bb-8e668eec329f",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "St. Pauls Oakleigh 3rd XI",
+      "batting": {
+        "runs": 12,
+        "balls": 17,
+        "fours": 1,
+        "sixes": 0,
+        "strikeRate": 70.59,
+        "notOut": true,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": null
+    },
+    {
+      "playerId": "nimsara-wijesinghe",
+      "displayName": "Nimsara Wijesinghe",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "0d00ebc0-94a1-4d11-97bb-8e668eec329f",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "St. Pauls Oakleigh 3rd XI",
+      "batting": {
+        "runs": 0,
+        "balls": 2,
+        "fours": 0,
+        "sixes": 0,
+        "strikeRate": 0,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 1,
+        "balls": 6,
+        "maidens": 0,
+        "runs": 4,
+        "wickets": 0,
+        "economy": 4
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "lasitha-ekanayake",
+      "displayName": "Lasitha Ekanayake",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "0d00ebc0-94a1-4d11-97bb-8e668eec329f",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "St. Pauls Oakleigh 3rd XI",
+      "batting": {
+        "runs": 11,
+        "balls": 14,
+        "fours": 2,
+        "sixes": 0,
+        "strikeRate": 78.57,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 2,
+        "balls": 12,
+        "maidens": 0,
+        "runs": 8,
+        "wickets": 0,
+        "economy": 4
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "yasuntha-gamalath",
+      "displayName": "Yasuntha Gamalath",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "0d00ebc0-94a1-4d11-97bb-8e668eec329f",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "St. Pauls Oakleigh 3rd XI",
+      "batting": {
+        "runs": 28,
+        "balls": 44,
+        "fours": 5,
+        "sixes": 0,
+        "strikeRate": 63.64,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": null
+    },
+    {
+      "playerId": "aruna-perera",
+      "displayName": "Aruna Perera",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "0d00ebc0-94a1-4d11-97bb-8e668eec329f",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "St. Pauls Oakleigh 3rd XI",
+      "batting": {
+        "runs": 20,
+        "balls": 38,
+        "fours": 4,
+        "sixes": 0,
+        "strikeRate": 52.63,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": null
+    },
+    {
+      "playerId": "kalindu-kumarasinghe",
+      "displayName": "Kalindu Kumarasinghe",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "0d00ebc0-94a1-4d11-97bb-8e668eec329f",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "St. Pauls Oakleigh 3rd XI",
+      "batting": null,
+      "bowling": {
+        "overs": 8,
+        "balls": 48,
+        "maidens": 0,
+        "runs": 32,
+        "wickets": 1,
+        "economy": 4
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "dilan-samarakoon",
+      "displayName": "Dilan Samarakoon",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "0d00ebc0-94a1-4d11-97bb-8e668eec329f",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "St. Pauls Oakleigh 3rd XI",
+      "batting": {
+        "runs": 18,
+        "balls": 25,
+        "fours": 3,
+        "sixes": 0,
+        "strikeRate": 72,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 5,
+        "balls": 30,
+        "maidens": 0,
+        "runs": 21,
+        "wickets": 0,
+        "economy": 4.2
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "thaushka-herath",
+      "displayName": "Thaushka Herath",
+      "identifiable": true,
+      "teamSlug": "loc-2",
+      "gameId": "0d00ebc0-94a1-4d11-97bb-8e668eec329f",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "St. Pauls Oakleigh 3rd XI",
+      "batting": {
+        "runs": 64,
+        "balls": 63,
+        "fours": 8,
+        "sixes": 2,
+        "strikeRate": 101.59,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 5,
+        "balls": 30,
+        "maidens": 0,
+        "runs": 29,
+        "wickets": 0,
+        "economy": 5.8
+      },
+      "fielding": null
+    },
+    {
+      "playerId": null,
+      "displayName": "Everad Seller",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "e55ba899-b58f-4a19-8b9b-eff8dcbcae88",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "Monash University 1st XI",
+      "batting": {
+        "runs": 28,
+        "balls": 25,
+        "fours": 4,
+        "sixes": 0,
+        "strikeRate": 112,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 8,
+        "balls": 48,
+        "maidens": 0,
+        "runs": 37,
+        "wickets": 3,
+        "economy": 4.63
+      },
+      "fielding": null
+    },
+    {
+      "playerId": null,
+      "displayName": "Senura Sellahewa",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "e55ba899-b58f-4a19-8b9b-eff8dcbcae88",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "Monash University 1st XI",
+      "batting": null,
+      "bowling": null,
+      "fielding": {
+        "catches": 1,
+        "stumpings": 0,
+        "runOuts": 0
+      }
+    },
+    {
+      "playerId": "pasindu-sunilchandra",
+      "displayName": "Pasindu Sunilchandra",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "e55ba899-b58f-4a19-8b9b-eff8dcbcae88",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "Monash University 1st XI",
+      "batting": {
+        "runs": 23,
+        "balls": 27,
+        "fours": 0,
+        "sixes": 1,
+        "strikeRate": 85.19,
+        "notOut": true,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 7,
+        "balls": 42,
+        "maidens": 0,
+        "runs": 36,
+        "wickets": 1,
+        "economy": 5.14
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "buwaneka-wakishta",
+      "displayName": "Buwaneka Wakishta",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "e55ba899-b58f-4a19-8b9b-eff8dcbcae88",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "Monash University 1st XI",
+      "batting": {
+        "runs": 40,
+        "balls": 50,
+        "fours": 3,
+        "sixes": 1,
+        "strikeRate": 80,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 7,
+        "balls": 42,
+        "maidens": 2,
+        "runs": 26,
+        "wickets": 1,
+        "economy": 3.71
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "thisara-nilupul-lankathilake",
+      "displayName": "Thisara Nilupul Lankathilake",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "e55ba899-b58f-4a19-8b9b-eff8dcbcae88",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "Monash University 1st XI",
+      "batting": {
+        "runs": 16,
+        "balls": 22,
+        "fours": 0,
+        "sixes": 1,
+        "strikeRate": 72.73,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 4,
+        "balls": 24,
+        "maidens": 0,
+        "runs": 25,
+        "wickets": 0,
+        "economy": 6.25
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "dinuth-deerasooriya",
+      "displayName": "Dinuth Deerasooriya",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "e55ba899-b58f-4a19-8b9b-eff8dcbcae88",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "Monash University 1st XI",
+      "batting": null,
+      "bowling": {
+        "overs": 5,
+        "balls": 30,
+        "maidens": 0,
+        "runs": 29,
+        "wickets": 0,
+        "economy": 5.8
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "janaka-don",
+      "displayName": "Janaka Don",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "e55ba899-b58f-4a19-8b9b-eff8dcbcae88",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "Monash University 1st XI",
+      "batting": {
+        "runs": 0,
+        "balls": 1,
+        "fours": 0,
+        "sixes": 0,
+        "strikeRate": 0,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": {
+        "catches": 2,
+        "stumpings": 0,
+        "runOuts": 0
+      }
+    },
+    {
+      "playerId": null,
+      "displayName": "Nuwan Gunawardhana",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "e55ba899-b58f-4a19-8b9b-eff8dcbcae88",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "Monash University 1st XI",
+      "batting": {
+        "runs": 22,
+        "balls": 15,
+        "fours": 3,
+        "sixes": 0,
+        "strikeRate": 146.67,
+        "notOut": true,
+        "didNotBat": false
+      },
+      "bowling": {
+        "overs": 5,
+        "balls": 30,
+        "maidens": 1,
+        "runs": 12,
+        "wickets": 0,
+        "economy": 2.4
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "ivan-udakara",
+      "displayName": "Ivan Udakara",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "e55ba899-b58f-4a19-8b9b-eff8dcbcae88",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "Monash University 1st XI",
+      "batting": null,
+      "bowling": {
+        "overs": 4,
+        "balls": 24,
+        "maidens": 0,
+        "runs": 25,
+        "wickets": 0,
+        "economy": 6.25
+      },
+      "fielding": null
+    },
+    {
+      "playerId": "tharindu-demika",
+      "displayName": "Tharindu Demika",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "e55ba899-b58f-4a19-8b9b-eff8dcbcae88",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "Monash University 1st XI",
+      "batting": {
+        "runs": 2,
+        "balls": 13,
+        "fours": 0,
+        "sixes": 0,
+        "strikeRate": 15.38,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": {
+        "catches": 1,
+        "stumpings": 0,
+        "runOuts": 0
+      }
+    },
+    {
+      "playerId": "thisura-waduge",
+      "displayName": "Thisura Waduge",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "e55ba899-b58f-4a19-8b9b-eff8dcbcae88",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "Monash University 1st XI",
+      "batting": {
+        "runs": 4,
+        "balls": 14,
+        "fours": 0,
+        "sixes": 0,
+        "strikeRate": 28.57,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": null
+    },
+    {
+      "playerId": "yasindu-hendavitharana",
+      "displayName": "Yasindu Hendavitharana",
+      "identifiable": true,
+      "teamSlug": "loc-1",
+      "gameId": "e55ba899-b58f-4a19-8b9b-eff8dcbcae88",
+      "round": "Round 10",
+      "date": "2026-12-19T01:30:00.000Z",
+      "opponent": "Monash University 1st XI",
+      "batting": {
+        "runs": 44,
+        "balls": 74,
+        "fours": 2,
+        "sixes": 0,
+        "strikeRate": 59.46,
+        "notOut": false,
+        "didNotBat": false
+      },
+      "bowling": null,
+      "fielding": null
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:40:47.755Z",
+  "generatedAt": "2026-12-19T21:57:58.396Z",
   "note": "Names in PlayHQ scorecards with no match in config/players.json. Add each as a new player or as an alias of an existing one.",
   "names": [
     {
@@ -9,6 +9,10 @@
     {
       "name": "Kushan Perera",
       "appearances": 3
+    },
+    {
+      "name": "Shenal Fernandez",
+      "appearances": 2
     },
     {
       "name": "Anushka Withanage",
@@ -23,7 +27,15 @@
       "appearances": 1
     },
     {
-      "name": "Shenal Fernandez",
+      "name": "Everad Seller",
+      "appearances": 1
+    },
+    {
+      "name": "Senura Sellahewa",
+      "appearances": 1
+    },
+    {
+      "name": "Nuwan Gunawardhana",
       "appearances": 1
     },
     {

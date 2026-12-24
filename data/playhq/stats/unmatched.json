@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:41:27.872Z",
+  "generatedAt": "2026-12-24T23:24:14.157Z",
   "note": "Names in PlayHQ scorecards with no match in config/players.json. Add each as a new player or as an alias of an existing one.",
   "names": [
     {
